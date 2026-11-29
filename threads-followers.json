@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "source": "threads-follower-history",
-  "updatedAt": "2026-11-28T15:58:50.747Z",
-  "count": 118,
+  "updatedAt": "2026-11-29T15:58:51.925Z",
+  "count": 122,
   "history": [
     {
       "capturedAt": "2026-10-23T09:57:00+09:00",
@@ -592,6 +592,26 @@
     {
       "capturedAt": "2026-11-28T23:37:43+09:00",
       "followers": 344,
+      "change": 0
+    },
+    {
+      "capturedAt": "2026-11-29T08:35:07+09:00",
+      "followers": 344,
+      "change": 0
+    },
+    {
+      "capturedAt": "2026-11-29T12:20:58+09:00",
+      "followers": 344,
+      "change": 0
+    },
+    {
+      "capturedAt": "2026-11-29T20:55:53+09:00",
+      "followers": 345,
+      "change": 1
+    },
+    {
+      "capturedAt": "2026-11-29T23:37:41+09:00",
+      "followers": 345,
       "change": 0
     }
   ]
