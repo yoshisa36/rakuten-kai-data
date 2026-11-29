@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T21:31:19+09:00",
+  "updatedAt": "2026-11-29T21:33:00+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -3742,6 +3742,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "追加露出：翌朝の手抜きと睡眠。11/28商品14:30は10Views、20時0、11:30未収録。09時14Views。24/48時間の掲載・閲覧・読者反応を比較し楽天日別実績とは分離。"
+    },
+    {
+      "reservationId": "KAI-20261130-0900",
+      "scheduledAt": "2026-11-30T09:00:00+09:00",
+      "text": "月曜の朝、子どもの連絡帳を開いて初めて今月がもう終わることに気づく、なんてこともありそう。11月、早すぎない？🍂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "追加露出：月末の時間感覚と共感。11/29商品3件の本文リンク掲載確認、初回3/7/1Views。11/28洗濯ロープ10→23Views、水切り0→7Views。24/48時間の掲載・閲覧・読者反応、楽天日別クリック/売上を別評価。"
+    },
+    {
+      "reservationId": "KAI-20261130-1130",
+      "scheduledAt": "2026-11-30T11:30:00+09:00",
+      "text": "PR｜冬の服って、たたんでもかさばるよね。折りたたみ式の引き出し収納を選ぶなら、厚手の服を入れた状態で引き出せるか、押入れの奥行きに合うかを確認しておきたい。",
+      "postType": "商品",
+      "productName": "6時間限定!15%OFFクーポン★クローゼット 収納 ボックス 押入れ収納 折りたたみ収納ケース 衣装ケース チェスト 3個 5個 10個セット 大容量 プラスチック 引き出し 洋服 衣類 収納 積み重ね スリム 省スペース おもちゃ 小物収納 工具不要 組立不要 新作 プレゼント",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sku58.8dcsq620.g00sku58.8dcsr202/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifecorner%2Fsncase-l-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifecorner%2Fi%2F10002330%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "履歴上同一商品URL・型番の投稿なし。11/23別型番の積み重ね収納と区別し、冬服の厚みと押入れ寸法を切り口にする。11/29商品3件の本文リンク掲載確認、初回3/7/1Views。11/28洗濯ロープ10→23Views、水切り0→7Views。24/48時間の掲載・閲覧・読者反応、楽天日別クリック/売上を別評価。"
+    },
+    {
+      "reservationId": "KAI-20261130-1430",
+      "scheduledAt": "2026-11-30T14:30:00+09:00",
+      "text": "PR｜大掃除で洗面台まで全部ピカピカにしたくなるけど、研磨する道具は素材選びが大事。エコピカは対応する陶器・タイル向けの研磨パッド。コーティング面など対象外の素材を取扱説明書で確認してから。",
+      "postType": "商品",
+      "productName": "頑固な 陶器汚れ をガッチリ落とす 洗剤いらず 経済的な エコピカ ブルー 【ゆうパケット 送料無料】 浴室 タイル 陶器 洗面ボール 水垢 輪ジミ 黒ズミ 洗面所 清掃用品 研磨パッド 業務用 ホワイトアルミナ タイル磨き 陶器磨き 大掃除 大掃除便利グッズ 大掃除グッズ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvh98.8dcsqe55.g00qvh98.8dcsr9b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwatasinoseikatu%2F10000891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwatasinoseikatu%2Fi%2F10000891%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/11から19日、18Views。年末前の素材適合性を中心に、時間帯も変更。11/29商品3件の本文リンク掲載確認、初回3/7/1Views。11/28洗濯ロープ10→23Views、水切り0→7Views。24/48時間の掲載・閲覧・読者反応、楽天日別クリック/売上を別評価。"
+    },
+    {
+      "reservationId": "KAI-20261130-1730",
+      "scheduledAt": "2026-11-30T17:30:00+09:00",
+      "text": "夕飯の準備中に子どもから『見て！』って言われると、手があと一本あればなあと思う🥹 でも見てほしいものがあるって、ちょっとうれしいことでもあるね。",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "通常交流：夕方の親子の両立への共感。11/29商品3件の本文リンク掲載確認、初回3/7/1Views。11/28洗濯ロープ10→23Views、水切り0→7Views。24/48時間の掲載・閲覧・読者反応、楽天日別クリック/売上を別評価。"
+    },
+    {
+      "reservationId": "KAI-20261130-2000",
+      "scheduledAt": "2026-11-30T20:00:00+09:00",
+      "text": "PR｜ぬいぐるみが増えると、全部を箱にしまうのもなんだか寂しい🧸 ハンモック型のルームモックなら、飾っておくものと遊ぶものを分ける選択肢に。固定方法・耐荷重を確認し、子どもが引っ張れない場所に。",
+      "postType": "商品",
+      "productName": "吊り下げ収納 ルームモック ハンモック おもちゃ 収納 隙間収納 （ ぬいぐるみ おしゃれ 吊り下げ 小物収納 ネット 吊り下げラック デッドスペース 見せる収納 おもちゃ収納 インテリア クローゼット ランドリー 小物 タオル 隙間 ）",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7288.8dcsqe27.g00q7288.8dcsr694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F294996%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10101403%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/8から22日、10/17は45Views・2Likes。床の空間から飾る物と遊ぶ物の区別へ変更。再紹介2件の例外は過去閲覧と19日以上の間隔、年末前の用途が異なるため。11/29商品3件の本文リンク掲載確認、初回3/7/1Views。11/28洗濯ロープ10→23Views、水切り0→7Views。24/48時間の掲載・閲覧・読者反応、楽天日別クリック/売上を別評価。"
+    },
+    {
+      "reservationId": "KAI-20261130-2100",
+      "scheduledAt": "2026-11-30T21:00:00+09:00",
+      "text": "明日の予定を忘れないようにスマホの通知を設定しても、通知を消した瞬間に忘れることってあるよね😅 終わったら消す、だけのルールでも少し気が楽になりそう。",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "追加露出：通知と忘れものの本音、具体的な工夫。11/29商品3件の本文リンク掲載確認、初回3/7/1Views。11/28洗濯ロープ10→23Views、水切り0→7Views。24/48時間の掲載・閲覧・読者反応、楽天日別クリック/売上を別評価。"
     }
   ]
 }
