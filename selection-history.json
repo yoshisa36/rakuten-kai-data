@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "source": "selection-history",
-  "updatedAt": "2026-12-01T23:57:12.298Z",
-  "count": 80,
+  "updatedAt": "2026-12-02T23:57:06.954Z",
+  "count": 81,
   "products": [
     {
       "selectedAt": "2026-11-30T23:57:11.023Z",
@@ -395,9 +395,9 @@
       "selectionReason": "58点 / 様子見 / 子供 収納 × 子供専用収納"
     },
     {
-      "selectedAt": "2026-11-21T23:57:06.127Z",
-      "selectedDate": "2026-11-21T15:00:00.000Z",
-      "rank": 5,
+      "selectedAt": "2026-12-02T23:57:05.433Z",
+      "selectedDate": "2026-12-02T15:00:00.000Z",
+      "rank": 2,
       "searchTheme": "省スペース 収納",
       "productType": "靴収納",
       "totalScore": 68,
@@ -941,9 +941,9 @@
       "selectionReason": "74点 / 採用候補 / 洗濯 便利グッズ × 洗濯用品"
     },
     {
-      "selectedAt": "2026-11-24T23:57:04.345Z",
-      "selectedDate": "2026-11-24T15:00:00.000Z",
-      "rank": 3,
+      "selectedAt": "2026-12-02T23:57:05.433Z",
+      "selectedDate": "2026-12-02T15:00:00.000Z",
+      "rank": 1,
       "searchTheme": "クローゼット 収納",
       "productType": "チェスト・引き出し",
       "totalScore": 71,
@@ -951,8 +951,8 @@
       "productName": "楽天1位【特典付き】収納ケース 衣類収納ケース 引き出し 収納ボックス 収納 クローゼット 衣装ケース ライクイット 積み重ね 衣類収納 洋服 ケース 押入れ 押し入れ収納 服 下着 ランドリー 寝室 洗面所 新生活 天板 S M L［ like-it クローゼットシステム 単品／セット ］",
       "price": 3520,
       "shop": "インテリアショップ roomy",
-      "reviewCount": 895,
-      "reviewAverage": 4.72,
+      "reviewCount": 897,
+      "reviewAverage": 4.71,
       "priceScore": 12,
       "reviewScore": 15,
       "reviewCountScore": 9,
@@ -1331,9 +1331,9 @@
       "selectionReason": "66点 / 様子見 / お風呂 収納 × 子供専用収納"
     },
     {
-      "selectedAt": "2026-11-22T23:57:02.978Z",
-      "selectedDate": "2026-11-22T15:00:00.000Z",
-      "rank": 5,
+      "selectedAt": "2026-12-02T23:57:05.433Z",
+      "selectedDate": "2026-12-02T15:00:00.000Z",
+      "rank": 3,
       "searchTheme": "子供 収納",
       "productType": "子供専用収納",
       "totalScore": 65,
@@ -2033,9 +2033,9 @@
       "selectionReason": "66点 / 様子見 / トイレ 収納 × ラック・棚"
     },
     {
-      "selectedAt": "2026-11-23T23:57:03.165Z",
-      "selectedDate": "2026-11-23T15:00:00.000Z",
-      "rank": 5,
+      "selectedAt": "2026-12-02T23:57:05.433Z",
+      "selectedDate": "2026-12-02T15:00:00.000Z",
+      "rank": 4,
       "searchTheme": "キッチン 便利グッズ",
       "productType": "ラック・棚",
       "totalScore": 65,
@@ -2083,6 +2083,32 @@
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_105_mr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10001982%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "testAxis": "洗濯 便利グッズ × 洗濯用品",
       "selectionReason": "69点 / 様子見 / 洗濯 便利グッズ × 洗濯用品"
+    },
+    {
+      "selectedAt": "2026-12-02T23:57:05.433Z",
+      "selectedDate": "2026-12-02T15:00:00.000Z",
+      "rank": 5,
+      "searchTheme": "お風呂 収納",
+      "productType": "吊り下げ収納",
+      "totalScore": 65,
+      "judgment": "様子見",
+      "productName": "tower《 山崎実業 マグネットバスルームラック タワー ラージ 》奥行き約12cm バスラック マグネットラック トレー ディスペンサー シャンプーボトル お風呂収納 壁面 浴室収納 壁掛け 浮かせる収納棚 時短 風呂場 磁石 公式 白 黒 おしゃれ 別注 9866 9867 YAMAZAKI",
+      "price": 3490,
+      "shop": "BATH ROOM バスルーム",
+      "reviewCount": 6241,
+      "reviewAverage": 4.79,
+      "priceScore": 12,
+      "reviewScore": 15,
+      "reviewCountScore": 10,
+      "problemScore": 15,
+      "keywordScore": 10,
+      "featureScore": 3,
+      "seasonScore": 0,
+      "itemCode": "bathroom:10002609",
+      "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-zk507%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10002609%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-zk507%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10002609%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "testAxis": "お風呂 収納 × 吊り下げ収納",
+      "selectionReason": "65点 / 様子見 / お風呂 収納 × 吊り下げ収納"
     }
   ]
 }
