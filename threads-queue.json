@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T21:28:22+09:00",
+  "updatedAt": "2026-12-02T21:32:59+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -3886,6 +3886,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "追加露出：片付けの脱線あるある。11/29ランドリーラック1→26Views・3Likes、POCO7→13、調味料3→3。24/48時間の公開リンク・Views・読者返信と日別クリック/売上を分離して比較。"
+    },
+    {
+      "reservationId": "KAI-20261203-0900",
+      "scheduledAt": "2026-12-03T09:00:00+09:00",
+      "text": "朝、子どものコップにお茶を注いでから「牛乳がよかった」。こういう日は大人がお茶を飲む係になる🥛",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "朝の飲み物あるある。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261203-1130",
+      "scheduledAt": "2026-12-03T11:30:00+09:00",
+      "text": "PR｜冬のシーツ、部屋干しの竿を一枚で占領しがち。スパイラル式を選ぶなら、掛けたシーツが床やほかの洗濯物に触れないか、竿の下の高さも測っておきたい。",
+      "postType": "商品",
+      "productName": "＼楽天ランキング1位獲得！／ シーツハンガー スパイラルハンガー ループハンガー 折りたたみ式 ハンガー 洗濯ハンガー 布団 バスタオル シーツ 便利グッズ 便利 物干しハンガー ハンガーラック 新生活 洗濯 部屋干し 浴室乾燥 省スペース ぐるぐる sp-hanger03",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt7q8.8dcsqb41.g00rt7q8.8dcsrb8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakara-jiang%2Fsp-hanger03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakara-jiang%2Fi%2F10033956%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/18から15日。前回の布を通す作業から、干した後の高さへ。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261203-1430",
+      "scheduledAt": "2026-12-03T14:30:00+09:00",
+      "text": "PR｜お風呂上がりに着る服、脱衣所に置きたいけど床には置きたくない。洗濯機横に付けるtowerの折り畳み棚なら、使うときだけ置き場を作る手も。磁石が付く平らな面と、開いたときの通路幅を確認したい。",
+      "postType": "商品",
+      "productName": "マグネット 折り畳み棚 TOWER 洗濯機 バスタオル置き 整理棚 パジャマ 着替え置き お風呂 バスタオル 脱衣所 タオル 便利グッズ 日用品雑貨 マグネットラック 収納用品 ホワイト 山崎実業 ブラック 暮らし 北欧 タワー 【K-Style】105 洗濯機横マグネット折り畳み棚",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_105_mr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10001982%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "履歴上初紹介。12/1の常設収納と異なり、一時置きと通路確保。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261203-1730",
+      "scheduledAt": "2026-12-03T17:30:00+09:00",
+      "text": "夕飯に野菜をもう一品、って考え始めると急に台所から出られなくなる。ミニトマトを洗って出すだけの日、あっていいよね🍅",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "丼投稿の16→24Viewsを受け、洗い物から調理工程を減らす話へ。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261203-2000",
+      "scheduledAt": "2026-12-03T20:00:00+09:00",
+      "text": "PR｜おもちゃの片付け、大人には分かる分類でも、子どもには『どの箱だっけ？』になりがち。アイリスオーヤマの絵本棚付きラックを選ぶなら、よく使う箱が見える高さと、取り出す前のスペースを確認したい。",
+      "postType": "商品",
+      "productName": "おもちゃ 収納 ラック 絵本棚 おもちゃ箱 絵本ラック 大容量 おもちゃ収納 キッズ収納 子供部屋 リビング 子供 コンパクト スリム 入学 入園 小学 教科書 ランドセルラック プレゼント アイリスオーヤマ 2段 3段 TKTHR-39R TKTHR26[2612SE]",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qksh8.8dcsqcb0.g00qksh8.8dcsr315/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyarahouse%2F7028488%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyarahouse%2Fi%2F10097342%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/17から16日。遊びかけの分離から戻す箱の見つけやすさへ。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261203-2100",
+      "scheduledAt": "2026-12-03T21:00:00+09:00",
+      "text": "寝る前に部屋を一周して、床にあるものだけ拾う。テーブルの上まで見始めると延長戦になるから、今日はそこでおしまい🛋️",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夜の片付けに終わりを作る提案。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
     }
   ]
 }
