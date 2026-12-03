@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "selection-history",
-  "updatedAt": "2026-12-02T23:57:06.954Z",
+  "updatedAt": "2026-12-03T23:57:08.240Z",
   "count": 81,
   "products": [
     {
@@ -135,9 +135,9 @@
       "selectionReason": "66点 / 様子見 / 洗面所収納 × ランドリー用品"
     },
     {
-      "selectedAt": "2026-11-25T23:57:05.285Z",
-      "selectedDate": "2026-11-25T15:00:00.000Z",
-      "rank": 3,
+      "selectedAt": "2026-12-03T23:57:06.961Z",
+      "selectedDate": "2026-12-03T15:00:00.000Z",
+      "rank": 4,
       "searchTheme": "省スペース 収納",
       "productType": "靴収納",
       "totalScore": 78,
@@ -603,8 +603,8 @@
       "selectionReason": "56点 / 様子見 / キッチン収納 × チェスト・引き出し"
     },
     {
-      "selectedAt": "2026-11-25T23:57:05.285Z",
-      "selectedDate": "2026-11-25T15:00:00.000Z",
+      "selectedAt": "2026-12-03T23:57:06.961Z",
+      "selectedDate": "2026-12-03T15:00:00.000Z",
       "rank": 1,
       "searchTheme": "洗濯 便利グッズ",
       "productType": "洗濯用品",
@@ -629,17 +629,17 @@
       "selectionReason": "84点 / 採用候補 / 洗濯 便利グッズ × 洗濯用品"
     },
     {
-      "selectedAt": "2026-11-25T23:57:05.285Z",
-      "selectedDate": "2026-11-25T15:00:00.000Z",
+      "selectedAt": "2026-12-03T23:57:06.961Z",
+      "selectedDate": "2026-12-03T15:00:00.000Z",
       "rank": 2,
       "searchTheme": "キッチン 便利グッズ",
       "productType": "その他",
       "totalScore": 81,
       "judgment": "採用候補",
-      "productName": "【楽天1位★生活の便利グッズ！】三角コーナー 浮かせる 本体 三角コーナー いらず 強力吸盤 ステンレス製 水切りネットホルダー 対応 生ごみスタンド 折りたたみ ネット 50枚付き 省スペース キッチンドレイン キッチン雑貨 水槽対応 生ゴミホルダー 生ゴミ処理",
+      "productName": "【楽天1位★P5倍 生活の便利グッズ！】三角コーナー 浮かせる 本体 三角コーナー いらず 強力吸盤 ステンレス製 水切りネットホルダー 対応 生ごみスタンド 折りたたみ ネット 50枚付き 省スペース キッチンドレイン キッチン雑貨 水槽対応 生ゴミホルダー 生ゴミ処理",
       "price": 1380,
       "shop": "Taigu 楽天市場店",
-      "reviewCount": 1078,
+      "reviewCount": 1080,
       "reviewAverage": 4.56,
       "priceScore": 20,
       "reviewScore": 13,
@@ -655,9 +655,9 @@
       "selectionReason": "81点 / 採用候補 / キッチン 便利グッズ × その他"
     },
     {
-      "selectedAt": "2026-11-25T23:57:05.285Z",
-      "selectedDate": "2026-11-25T15:00:00.000Z",
-      "rank": 4,
+      "selectedAt": "2026-12-03T23:57:06.961Z",
+      "selectedDate": "2026-12-03T15:00:00.000Z",
+      "rank": 5,
       "searchTheme": "子供 食事 便利グッズ",
       "productType": "子育て用品",
       "totalScore": 76,
@@ -1513,9 +1513,9 @@
       "selectionReason": "64点 / 様子見 / 掃除 便利グッズ × 掃除用品"
     },
     {
-      "selectedAt": "2026-11-26T23:57:05.325Z",
-      "selectedDate": "2026-11-26T15:00:00.000Z",
-      "rank": 2,
+      "selectedAt": "2026-12-03T23:57:06.961Z",
+      "selectedDate": "2026-12-03T15:00:00.000Z",
+      "rank": 3,
       "searchTheme": "クローゼット 収納",
       "productType": "チェスト・引き出し",
       "totalScore": 81,
@@ -1523,7 +1523,7 @@
       "productName": "収納ケース 引き出し プラスチック 日本製 おしゃれ【プラストベーシック】 幅17cm 幅34cm 幅51cm 奥行45cm ほこりの入りにくい壁タイプ 半透明タイプ クローゼット 押入れ 衣類収納 衣装ケース クリアケース 衣替え 収納 タンス 箪笥 おしゃれ 組み立て不要",
       "price": 1100,
       "shop": "リブウェル 楽天市場店",
-      "reviewCount": 3255,
+      "reviewCount": 3260,
       "reviewAverage": 4.41,
       "priceScore": 20,
       "reviewScore": 11,
