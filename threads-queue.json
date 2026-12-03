@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T21:32:59+09:00",
+  "updatedAt": "2026-12-03T21:34:49+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -3958,6 +3958,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "夜の片付けに終わりを作る提案。公開後24/48時間のリンク掲載・閲覧・読者反応と、楽天の日別クリック・売上・報酬を別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261204-0900",
+      "scheduledAt": "2026-12-04T09:00:00+09:00",
+      "text": "子どものシール、渡した紙には一枚だけ。気づくと大人の服のほうがにぎやかになってること、あるよね😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "育児の小さなあるある。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
+    },
+    {
+      "reservationId": "KAI-20261204-1130",
+      "scheduledAt": "2026-12-04T11:30:00+09:00",
+      "text": "PR｜浴室の床、全部こする気力がない日は、足元の気になる一角だけでも。アズマ工業の浴室床洗い smart779を選ぶなら、家の床材に使えるかを先に確認したい。",
+      "postType": "商品",
+      "productName": "★注目商品★送料無料 !(定形外) 磁石で浮かせる収納 アズマ工業 浴室床洗い 本体 smart779 浴室床用 掃除ブラシ【 マグネット収納 ハンディ 掃除道具 たわし 簡単 風呂掃除 スポンジ 強力 便利グッズ 】 送料込 150T◇ 浴室床洗い本体",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2un8.8dcsq84f.g00s2un8.8dcsr1a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-plaza%2F10016233%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-plaza%2Fi%2F10016240%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/14から20日。保管から部分掃除へ。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
+    },
+    {
+      "reservationId": "KAI-20261204-1430",
+      "scheduledAt": "2026-12-04T14:30:00+09:00",
+      "text": "PR｜帰省先で洗った子どもの靴下、タオルと一緒に掛けると片方だけ見失いがち。折りたたみの携帯ピンチハンガーなら、小物をまとめて干す候補に。広げたときの幅と、掛ける場所を確認しておきたい。",
+      "postType": "商品",
+      "productName": "ピンチハンガー トラベル 携帯用 2個セット 旅行 便利グッズ 旅行 洗濯 物干し 洗濯バサミ 折りたたみ 洗濯ハンガー 小物干し コンパクト 軽量 収納ポーチ付 部屋干し 靴下 下着 タオル 出張 ホテル 入院 一人暮らし 車中泊 キャンプ 洗濯グッズ 4色 ポスト投函",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ufg88.8dcsqe9e.g00ufg88.8dcsr970/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhphvnmkt%2F20241106sentakubasami%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhphvnmkt%2Fi%2F10000501%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/20から14日。旅行の一足干しから帰省の小物をまとめる用途へ。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
+    },
+    {
+      "reservationId": "KAI-20261204-1730",
+      "scheduledAt": "2026-12-04T17:30:00+09:00",
+      "text": "金曜の夕飯、昨日のおかずをもう一回出してもいいよね。今日はお皿を変える元気まで残ってたら上出来🍲",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "丼投稿25Viewsを受け、作り足さない夕飯へ。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
+    },
+    {
+      "reservationId": "KAI-20261204-2000",
+      "scheduledAt": "2026-12-04T20:00:00+09:00",
+      "text": "PR｜玄関の靴置き場、子どもの靴だけなら低い段があると戻しやすそう。奥行きの浅い3段ラックを選ぶなら、子どもが前に立って靴を出せる余白と、置きたい靴が収まるかを見ておきたい。",
+      "postType": "商品",
+      "productName": "シューズラック 3段 スリム 省スペース 幅45×奥行17.5×高さ60.5cm （ シューズスタンド 6足 靴収納 玄関 下駄箱 靴 収納 ラック 簡単 組み立て 玄関収納 シューズ シューズボックス 継ぎ足し可能 ）",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7288.8dcsqe27.g00q7288.8dcsr694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F4979625204840%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10027074%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/18から16日。翌朝の仮置きから子どもが戻せる場所へ。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
+    },
+    {
+      "reservationId": "KAI-20261204-2100",
+      "scheduledAt": "2026-12-04T21:00:00+09:00",
+      "text": "寝かしつけが終わったら自由時間、のはずが、ソファに座った瞬間もう眠い。夜の自分に期待しすぎたかも🌙",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夜の余力のなさに共感。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
     }
   ]
 }
