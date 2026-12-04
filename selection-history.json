@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "source": "selection-history",
-  "updatedAt": "2026-12-03T23:57:08.240Z",
-  "count": 81,
+  "updatedAt": "2026-12-04T23:57:13.834Z",
+  "count": 82,
   "products": [
     {
       "selectedAt": "2026-11-30T23:57:11.023Z",
@@ -707,18 +707,18 @@
       "selectionReason": "75点 / 採用候補 / デッドスペース 収納 × 子供専用収納"
     },
     {
-      "selectedAt": "2026-11-27T23:57:03.743Z",
-      "selectedDate": "2026-11-27T15:00:00.000Z",
-      "rank": 1,
+      "selectedAt": "2026-12-04T23:57:12.815Z",
+      "selectedDate": "2026-12-04T15:00:00.000Z",
+      "rank": 4,
       "searchTheme": "掃除 便利グッズ",
       "productType": "掃除用品",
       "totalScore": 74,
       "judgment": "採用候補",
-      "productName": "【マーナ公式】水だけで水垢汚れが落ちる 水ピカ バススポンジ お風呂掃除 スポンジ 洗剤なし 浴室 浴槽 鏡 壁 水垢落とし 水あか バススポンジ ウロコ取り おしゃれ 掃除道具 掃除用品 浴室掃除 吊り下げ 風呂用スポンジ・ブラシ 便利グッズ 日本製 W686",
+      "productName": "水ピカ バススポンジ 【マーナ公式】お風呂掃除 スポンジ 洗剤不要 風呂 洗い 便利グッズ 洗剤なし 浴室 浴槽 鏡 壁 水垢落とし 水あか バススポンジ ウロコ取り おしゃれ 掃除道具 掃除用品 浴室掃除 吊り下げ 風呂用スポンジ・ブラシ 日本製 W686",
       "price": 528,
       "shop": "マーナ公式楽天市場店",
-      "reviewCount": 107,
-      "reviewAverage": 4.52,
+      "reviewCount": 108,
+      "reviewAverage": 4.53,
       "priceScore": 15,
       "reviewScore": 13,
       "reviewCountScore": 8,
@@ -733,8 +733,8 @@
       "selectionReason": "74点 / 採用候補 / 掃除 便利グッズ × 掃除用品"
     },
     {
-      "selectedAt": "2026-11-26T23:57:05.325Z",
-      "selectedDate": "2026-11-26T15:00:00.000Z",
+      "selectedAt": "2026-12-04T23:57:12.815Z",
+      "selectedDate": "2026-12-04T15:00:00.000Z",
       "rank": 1,
       "searchTheme": "洗濯 便利グッズ",
       "productType": "洗濯用品",
@@ -811,19 +811,19 @@
       "selectionReason": "73点 / 採用候補 / 掃除 便利グッズ × 掃除用品"
     },
     {
-      "selectedAt": "2026-11-20T23:57:05.449Z",
-      "selectedDate": "2026-11-20T15:00:00.000Z",
-      "rank": 2,
+      "selectedAt": "2026-12-04T23:57:12.815Z",
+      "selectedDate": "2026-12-04T15:00:00.000Z",
+      "rank": 3,
       "searchTheme": "クローゼット 収納",
       "productType": "チェスト・引き出し",
-      "totalScore": 73,
+      "totalScore": 77,
       "judgment": "様子見",
-      "productName": "【50％OFFクーポン】即納 収納ボックス 木製天板 目隠しホワイト 収納ケース チェスト 折りたたみ 収納 ふた付き キャスター付き 5面開き 前開き 27L 40L 53L 82L 屋外 おしゃれ プラスチック 衣装ケース コンテナ ボックス 衣類 布団",
-      "price": 2680,
+      "productName": "[最大55％OFF!2,680円→1,206円] 即納 収納ボックス 木製天板 目隠しホワイト 収納ケース チェスト 折りたたみ 収納 ふた付き キャスター付き 5面開き 前開き 27L 40L 53L 82L 屋外 おしゃれ プラスチック 衣装ケース コンテナ ボックス 衣類 布団",
+      "price": 1206,
       "shop": "フリーライフ",
-      "reviewCount": 4709,
+      "reviewCount": 4829,
       "reviewAverage": 4.56,
-      "priceScore": 16,
+      "priceScore": 20,
       "reviewScore": 13,
       "reviewCountScore": 10,
       "problemScore": 10,
@@ -834,7 +834,7 @@
       "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rgpg8.8dcsq78c.g00rgpg8.8dcsr959/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-kaei-trading%2Fzk-snb02-all%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-kaei-trading%2Fi%2F10000740%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rgpg8.8dcsq78c.g00rgpg8.8dcsr959/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-kaei-trading%2Fzk-snb02-all%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-kaei-trading%2Fi%2F10000740%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "testAxis": "クローゼット 収納 × チェスト・引き出し",
-      "selectionReason": "73点 / 様子見 / クローゼット 収納 × チェスト・引き出し"
+      "selectionReason": "77点 / 様子見 / クローゼット 収納 × チェスト・引き出し"
     },
     {
       "selectedAt": "2026-11-12T23:57:16.961Z",
@@ -993,9 +993,9 @@
       "selectionReason": "69点 / 様子見 / 掃除 便利グッズ × 掃除用品"
     },
     {
-      "selectedAt": "2026-11-21T23:57:06.127Z",
-      "selectedDate": "2026-11-21T15:00:00.000Z",
-      "rank": 1,
+      "selectedAt": "2026-12-04T23:57:12.815Z",
+      "selectedDate": "2026-12-04T15:00:00.000Z",
+      "rank": 2,
       "searchTheme": "お風呂 収納",
       "productType": "吊り下げ収納",
       "totalScore": 78,
@@ -1003,7 +1003,7 @@
       "productName": "tower《 山崎実業 マグネットスプレーボトルハンガー タワー 》スプレーボトルホルダー 浮かせる収納 引っ掛ける スプレーフック ラック マグネット収納 お風呂収納 お風呂場 バスルーム 防カビ対策 ヌメリ対策 水切り 掃除 壁掛け シンプル 公式 白 黒 9916 9917 YAMAZAKI",
       "price": 1980,
       "shop": "BATH ROOM バスルーム",
-      "reviewCount": 2712,
+      "reviewCount": 2714,
       "reviewAverage": 4.79,
       "priceScore": 20,
       "reviewScore": 15,
@@ -2109,6 +2109,32 @@
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-zk507%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10002609%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "testAxis": "お風呂 収納 × 吊り下げ収納",
       "selectionReason": "65点 / 様子見 / お風呂 収納 × 吊り下げ収納"
+    },
+    {
+      "selectedAt": "2026-12-04T23:57:12.815Z",
+      "selectedDate": "2026-12-04T15:00:00.000Z",
+      "rank": 5,
+      "searchTheme": "おもちゃ 収納",
+      "productType": "子供専用収納",
+      "totalScore": 73,
+      "judgment": "採用候補",
+      "productName": "【スーパーセール 半額】おもちゃ 収納 おしゃれ おむつストッカー 大容量 おもちゃ箱 ボックス 収納ボックス 布 折りたたみ ストレージバッグ かご 棚 北欧 子供 目隠し ストレージボックス ベビー インテリア 出産祝い ペア Pehr Bin Lサイズ",
+      "price": 2365,
+      "shop": "キッズ&ベビー カイズ KIDS&BABY",
+      "reviewCount": 461,
+      "reviewAverage": 4.66,
+      "priceScore": 16,
+      "reviewScore": 13,
+      "reviewCountScore": 8,
+      "problemScore": 20,
+      "keywordScore": 10,
+      "featureScore": 6,
+      "seasonScore": 0,
+      "itemCode": "caizu-corporation:10003660",
+      "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00raaj8.8dcsqac1.g00raaj8.8dcsr1ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcaizu-corporation%2Fca63-bins%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcaizu-corporation%2Fi%2F10003660%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00raaj8.8dcsqac1.g00raaj8.8dcsr1ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcaizu-corporation%2Fca63-bins%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcaizu-corporation%2Fi%2F10003660%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "testAxis": "おもちゃ 収納 × 子供専用収納",
+      "selectionReason": "73点 / 採用候補 / おもちゃ 収納 × 子供専用収納"
     }
   ]
 }
