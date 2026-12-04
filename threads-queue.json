@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T21:34:49+09:00",
+  "updatedAt": "2026-12-04T21:31:55+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4030,6 +4030,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "夜の余力のなさに共感。公開後24/48時間のリンク掲載・Views・読者反応と、楽天日別クリック・売上・報酬を別に評価。"
+    },
+    {
+      "reservationId": "KAI-20261205-0900",
+      "scheduledAt": "2026-12-05T09:00:00+09:00",
+      "text": "休みの日の朝、子どもの「見て、起きてるよ」は報告じゃなくて、たぶん大人の起床ボタン☀️ あと5分がいちばん欲しい日に限って早い。",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休日朝の親子の温度差。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261205-1130",
+      "scheduledAt": "2026-12-05T11:30:00+09:00",
+      "text": "PR｜子どもが自分ですくう日は、食べこぼしまで込みでごはん。ポケット付きのシリコンマットを選ぶなら、椅子を寄せたときにポケットが邪魔にならないか、食後に外して洗いやすいかも見ておきたい。",
+      "postType": "商品",
+      "productName": "ベビー ランチョンマット ランチマット 離乳食 防水 シリコン 雲 お食事マット プレースマット 赤ちゃん キッズ 受け皿つき ポケット 子供 食べこぼし ベビー食器 撥水 便利グッズ 食洗機 耐熱 出産祝い",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tric8.8dcsq8b1.g00tric8.8dcsr80d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcareland%2Fbp-lmat%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcareland%2Fi%2F10000234%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/20から15日。食器が載るかから椅子との干渉・洗いやすさへ。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261205-1430",
+      "scheduledAt": "2026-12-05T14:30:00+09:00",
+      "text": "PR｜朝に窓の水滴を拭くなら、カーテンが濡れる前に窓の下だけでも。マーナの小回りのきくスキージーを選ぶなら、掃き出し窓より小さな窓で取り回しやすいか、窓の幅を先に見ておきたい。",
+      "postType": "商品",
+      "productName": "リニューアル 小回りのきく スキージー【マーナ公式】メール便 水切りワイパー お風呂 スクイジー スクレーパー ヘラ 床用 浴室 壁 窓拭き 結露 ガラス ミニ スリム コンパクト おしゃれ 水滴 バス用品 カビ予防 防カビ 水垢 掃除グッズ 掃除用品 便利グッズ W677",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw607%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10005651%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/13から22日。拭く手順から小窓での取り回しへ。型番の断定は避ける。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261205-1730",
+      "scheduledAt": "2026-12-05T17:30:00+09:00",
+      "text": "土曜の夕飯、買ってきたコロッケを袋のまま出すか、お皿に移すか。お皿に移しただけで「夕飯を作った側」の気分にはなれる🥔",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理の手抜きを笑いにする。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261205-2000",
+      "scheduledAt": "2026-12-05T20:00:00+09:00",
+      "text": "PR｜洗濯機横のすき間、幅が足りても防水パンの段差で棚が置けないことがある。幅18cmの引き出し収納を選ぶなら、段差をまたげる脚の有無と、設置した状態で引き出しが開くかを先に確認したい。",
+      "postType": "商品",
+      "productName": "隙間収納 18cm 引出し 4段/3段 段差をまたげる専用脚 隙間ストッカー 中が透けない隙間ストッカー スリムストッカー すきま すき間 ラック 防水パン 洗面所収納 洗濯機横 収納 ランドリー収納 日本製 【送料無料】",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui98.8dcsqb62.g00pui98.8dcsra7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fqs102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10016213%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/14から21日。詰替えの出し入れから設置の段差へ。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261205-2100",
+      "scheduledAt": "2026-12-05T21:00:00+09:00",
+      "text": "掃除する場所を紙に書くと、一覧を作っただけでちょっと満足する。そろそろ『洗面台だけ』と一行書いて終わりにする日があってもいい📝",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除の計画を小さくする共感。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
     }
   ]
 }
