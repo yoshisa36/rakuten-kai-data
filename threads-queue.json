@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T21:31:55+09:00",
+  "updatedAt": "2026-12-05T21:32:05+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4102,6 +4102,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "掃除の計画を小さくする共感。24/48時間でリンク掲載・閲覧・読者反応を比較し、楽天日別クリック・売上・報酬は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261206-0900",
+      "scheduledAt": "2026-12-06T09:00:00+09:00",
+      "text": "子どもがリモコンを持つと、親が座ったタイミングでテレビの入力が切り替わる。見たい番組にたどり着くまでが日曜のミニゲーム📺",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休日の育児あるある。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261206-1130",
+      "scheduledAt": "2026-12-06T11:30:00+09:00",
+      "text": "PR｜買ってきたバナナ、買い物袋から出したまま置く場所に迷うことも。ケユカのバナナスタンドで定位置を作るなら、房を掛けたまま一本取りやすい向きと、台の周りの余裕を見ておきたい🍌",
+      "postType": "商品",
+      "productName": "【KEYUCA公式店】ケユカ Salmo バナナスタンド[バナナツリー ステンレス バナナ掛け バナナハンガー おしゃれ シンプル プレゼント バナナ ツリー バナナホルダー スタンド ハンガー ホルダー 吊り下げ キッチン雑貨 キッチン 便利グッズ ディスプレイ 卓上 吊るす収納]",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00reyl8.8dcsq07a.g00reyl8.8dcsrb03/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeyuca%2F3500450%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeyuca%2Fi%2F10020019%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/22から14日。棚の高さから一本取る動作へ。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261206-1430",
+      "scheduledAt": "2026-12-06T14:30:00+09:00",
+      "text": "PR｜浴槽ぜんぶを洗う前に、気になるふちだけさっと拭きたい日も。マーナの水ピカ バススポンジを選ぶなら、家の浴槽の素材に使えるかと、ふちに沿って動かしやすいかを見ておきたい。",
+      "postType": "商品",
+      "productName": "水ピカ バススポンジ 【マーナ公式】お風呂掃除 スポンジ 洗剤不要 風呂 洗い 便利グッズ 洗剤なし 浴室 浴槽 鏡 壁 水垢落とし 水あか バススポンジ ウロコ取り おしゃれ 掃除道具 掃除用品 浴室掃除 吊り下げ 風呂用スポンジ・ブラシ 日本製 W686",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10000531%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/20から16日。掃除面全般から浴槽のふちへ。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261206-1730",
+      "scheduledAt": "2026-12-06T17:30:00+09:00",
+      "text": "夕飯の支度中、電子レンジが鳴ると一瞬だけ『できた！』って気分になる。温まったのは一品だけで、台所にはまだ途中の鍋があるんだけどね🍲",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "家事の途中にある小さな達成感。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261206-2000",
+      "scheduledAt": "2026-12-06T20:00:00+09:00",
+      "text": "PR｜寝る前にぬいぐるみを一つずつ並べ直す余力がない日は、まとめて戻せる入れ物があるとラクそう。Pehrの布製収納ボックスを選ぶなら、よく遊ぶぬいぐるみが入るかと、子どもが自分で取り出せる深さかを見たい。",
+      "postType": "商品",
+      "productName": "【スーパーセール 半額】おもちゃ 収納 おしゃれ おむつストッカー 大容量 おもちゃ箱 ボックス 収納ボックス 布 折りたたみ ストレージバッグ かご 棚 北欧 子供 目隠し ストレージボックス ベビー インテリア 出産祝い ペア Pehr Bin Lサイズ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00raaj8.8dcsqac1.g00raaj8.8dcsr1ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcaizu-corporation%2Fca63-bins%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcaizu-corporation%2Fi%2F10003660%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "履歴上初紹介。吊り下げや箱の分類と違い、一か所に戻す用途。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261206-2100",
+      "scheduledAt": "2026-12-06T21:00:00+09:00",
+      "text": "日曜の夜、明日のためにお米だけ量っておくと、そこで家事は終わりにしたくなる。残りは明日の自分に任せよう。せめて今夜の自分は早めに寝たい😴",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "日曜夜の現実的な区切り。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
     }
   ]
 }
