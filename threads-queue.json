@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:32:05+09:00",
+  "updatedAt": "2026-12-06T21:34:52+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4174,6 +4174,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "日曜夜の現実的な区切り。公開24/48時間のリンク掲載・閲覧・読者反応、楽天の日別クリック・売上・報酬は別に確認。"
+    },
+    {
+      "reservationId": "KAI-20261207-0900",
+      "scheduledAt": "2026-12-07T09:00:00+09:00",
+      "text": "月曜の朝、食パンの袋を開けたら残り一枚。こういうときだけ、家族の朝ごはん会議が始まる🍞",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "朝の食事あるある。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261207-1130",
+      "scheduledAt": "2026-12-07T11:30:00+09:00",
+      "text": "PR｜冷蔵庫を開けてから副菜を考える日は、先に使いたい豆腐や納豆が見えると決めやすそう。towerの冷蔵庫用トレーなら、普段買うパックが並ぶ幅と、扉を開けたときに引き出せるかを見ておきたい。",
+      "postType": "商品",
+      "productName": "tower【 山崎実業 冷蔵庫中収納ケース タワー S / M / L 仕切り付き 】冷蔵庫収納トレー Sサイズ Lサイズ 納豆 豆腐 パック 食品 食材 冷蔵庫中 冷蔵庫内 省スペース すっきり 整理整頓 台所 キッチン 公式 クリア 白 黒 おしゃれ 1475 1476 5762 5763 1477 1478 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qn4o8.8dcsq293.g00qn4o8.8dcsra60/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-5762%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamayuu%2Fi%2F10019787%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/21から16日。買い足し防止から夕飯の食材選びへ。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261207-1430",
+      "scheduledAt": "2026-12-07T14:30:00+09:00",
+      "text": "PR｜冬の上着、家族分を同じ場所に掛けると、急いでいるときほど探しづらい。二段式のハンガーラックなら、子どもが手を伸ばせる段と、大人の上着の裾が下段に当たらないかを見て選びたい。",
+      "postType": "商品",
+      "productName": "ハンガーラック おしゃれ 可愛い 2段 省スペース 白 黒 幅100 耐荷重120kg スリム 頑丈 キャスター 付き コートハンガー 大容量 コンパクト 衣類ハンガー コート掛け 洋服掛け 子供 ダブル ハンガー 業務用 什器 倉庫 アパレル",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r4xb8.8dcsqa8d.g00r4xb8.8dcsre20/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fannon%2Fhps2-100cr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fannon%2Fi%2F10014739%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/3から34日。丈別の収納から家族で使う高さへ。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261207-1730",
+      "scheduledAt": "2026-12-07T17:30:00+09:00",
+      "text": "夕飯のあとに洗うつもりで、水を張ったフライパン。水に浸けたところで一回仕事を終えた気になるの、あれ不思議だね🍳",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "家事の手抜きを責めないあるある。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261207-2000",
+      "scheduledAt": "2026-12-07T20:00:00+09:00",
+      "text": "PR｜子どもとお風呂に入ると、足元に物が増えるだけで動きづらい。towerの引っ掛け風呂イスを選ぶなら、座る人に合う高さと、掛けたときに出入りの邪魔にならない位置を確認したい。",
+      "postType": "商品",
+      "productName": "tower《 山崎実業 引っ掛け風呂イス タワー SH25 / SH30 単品 / セット / キッズ用 SH13 》 座面25cm/30cm/13cm 磁石 子供用 バスチェアー お風呂いす お風呂の椅子 お風呂セット フック 浮かせる収納 フック バススツール 公式 白黒 5383 5378 5526 3607 1763 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-5383-set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10004189%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/21から16日。床掃除から親子の入浴動線へ。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261207-2100",
+      "scheduledAt": "2026-12-07T21:00:00+09:00",
+      "text": "大掃除のつもりで玄関を見渡すと急に途方に暮れるけど、たたきの砂だけ集めたら今日は終わりでもいい。掃除の続きは逃げないしね🧹",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/5の52Viewsの小さく区切る掃除を玄関の具体例で再検証。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
     }
   ]
 }
