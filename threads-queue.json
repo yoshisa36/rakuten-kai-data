@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T21:34:52+09:00",
+  "updatedAt": "2026-12-07T21:30:53+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4246,6 +4246,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "12/5の52Viewsの小さく区切る掃除を玄関の具体例で再検証。24/48時間で掲載・反応を比較。日別楽天成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261208-0900",
+      "scheduledAt": "2026-12-08T09:00:00+09:00",
+      "text": "出かける前に子どもが石を拾うと、何の変哲もない石が急に『絶対なくしちゃだめなやつ』になる。大人のポケット、今日も宝箱🪨",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "育児の小さな宝物あるある。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261208-1130",
+      "scheduledAt": "2026-12-08T11:30:00+09:00",
+      "text": "PR｜鍋の野菜を切ると、まな板の端がすぐ皮や葉っぱでいっぱいに。折りたたみ式の水切りネットホルダーを選ぶなら、まな板からくずを移しやすい位置に付けられるかと、使うネットの口が合うかを見ておきたい。",
+      "postType": "商品",
+      "productName": "【楽天1位★P5倍 生活の便利グッズ！】三角コーナー 浮かせる 本体 三角コーナー いらず 強力吸盤 ステンレス製 水切りネットホルダー 対応 生ごみスタンド 折りたたみ ネット 50枚付き 省スペース キッチンドレイン キッチン雑貨 水槽対応 生ゴミホルダー 生ゴミ処理",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u8568.8dcsq351.g00u8568.8dcsrc4b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaigu188%2Fshort_sieve%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftaigu188%2Fi%2F10000816%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/24から14日。閉じた状態の干渉から調理中の移しやすさへ。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261208-1430",
+      "scheduledAt": "2026-12-08T14:30:00+09:00",
+      "text": "PR｜トイレ掃除の替えブラシ、袋のまま置くと残りが分かりづらい。替えも入れられるtowerのスタンドなら、交換分を入れやすいかと、掃除のときに本体ごとよけやすい場所に置けるかを見て選びたい。",
+      "postType": "商品",
+      "productName": "（土・日発送可） [ 替えブラシ収納付き流せるトイレブラシスタンド タワー ] 山崎実業 公式 tower トイレブラシ 収納 5722 5723 / トイレ収納 スリム トイレブラシ立て 掃除道具 タワーシリーズ JGS 最強配送 dej cpj 送料無料",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q98.8dcsq5d4.g00q1q98.8dcsr60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fymj-00845%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10158820%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/21から17日。取りに戻る手間から補充と床掃除へ。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261208-1730",
+      "scheduledAt": "2026-12-08T17:30:00+09:00",
+      "text": "夕飯は鍋にすると楽なはずなのに、切る野菜を増やした途端に話が違ってくる。白菜と肉だけで鍋って呼んでいいんだよね🥬",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "具体的に省ける調理工程を題材に。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261208-2000",
+      "scheduledAt": "2026-12-08T20:00:00+09:00",
+      "text": "PR｜冬の玄関、ブーツに棚を一段使うと、いつもの靴が行き場を失いがち。高さ調節できるくつホルダーは、低めの靴を同じ棚にまとめたいときの候補。靴を載せた状態で棚に収まるか、先に測っておきたい。",
+      "postType": "商品",
+      "productName": "靴 ホルダー 透明 6個入 靴収納 6足 （ 靴収納 玄関収納 靴ホルダー シューズホルダー スタンド くつ クツ スリム 収納 高さ調節 クリアタイプ 靴スタンド 靴箱整理 靴箱 下駄箱 玄関 省スペース ）",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7288.8dcsqe27.g00q7288.8dcsr694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F385416set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10171714%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "10/26から43日。冬の靴の入れ替えを切り口に。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261208-2100",
+      "scheduledAt": "2026-12-08T21:00:00+09:00",
+      "text": "洗面所の鏡、全部磨くのは明日でも、歯みがきの飛びはねが目に入るところだけ拭いたら今日は終わり。年末でも毎晩が大掃除じゃなくていい🫧",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/5の掃除を小さく区切る話の再検証。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
     }
   ]
 }
