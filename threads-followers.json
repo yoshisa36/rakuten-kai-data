@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "source": "threads-follower-history",
-  "updatedAt": "2026-12-06T15:58:51.583Z",
-  "count": 149,
+  "updatedAt": "2026-12-07T15:58:51.190Z",
+  "count": 150,
   "history": [
     {
       "capturedAt": "2026-10-23T09:57:00+09:00",
@@ -746,6 +746,11 @@
     },
     {
       "capturedAt": "2026-12-06T23:37:44+09:00",
+      "followers": 354,
+      "change": 0
+    },
+    {
+      "capturedAt": "2026-12-07T08:35:07+09:00",
       "followers": 354,
       "change": 0
     }
