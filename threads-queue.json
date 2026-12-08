@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T21:30:53+09:00",
+  "updatedAt": "2026-12-08T21:34:31+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4318,6 +4318,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "12/5の掃除を小さく区切る話の再検証。24/48時間のリンク掲載・閲覧・読者反応を確認。楽天の日別売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261209-0900",
+      "scheduledAt": "2026-12-09T09:00:00+09:00",
+      "text": "朝、子どもが昨日の遊びの続きを始めると、大人の『そろそろ出るよ』だけ別の時間帯にいるみたい。こっちもあと一ブロックだけ待ちたくなる🧩",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "朝の親子の時間差。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261209-1130",
+      "scheduledAt": "2026-12-09T11:30:00+09:00",
+      "text": "PR｜五徳のこげ、年末に全部落とそうとすると腰が重い。気になる一個から始めるなら、ピカスティックも候補に。研磨する道具なので、五徳の素材や表面加工に使えるか、コンロと製品の説明を先に確認したい。",
+      "postType": "商品",
+      "productName": "【楽天スーパーSALE最大29倍＆先着クーポン〜エントリーでP10倍+買いまわり19倍!】トイレ掃除 【めざましTVで紹介されました】 尿石 落とし 掃除のプロも愛用 ピカスティック 強力 業務用 五徳 コゲとり IH クリーナー コゲ取り コンロ 五徳掃除 トイレ ブラシ 尿石除去 洗面",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0if8.8dcsqdc7.g00u0if8.8dcsr450/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsevensails%2Fpika_2p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsevensails%2Fi%2F10000001%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/23から16日。便器から五徳へ、適合確認を優先。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261209-1430",
+      "scheduledAt": "2026-12-09T14:30:00+09:00",
+      "text": "PR｜洗濯物をたたんだあと、予備のタオルを出すたびに普段使いまで崩れると面倒。伸縮棚で上下に分けるなら、棚の幅に加えて、たたんだタオルを手前から抜ける高さも測っておきたい。",
+      "postType": "商品",
+      "productName": "クーポンで【最安 1,780円〜/1点】【あす楽】【楽天1位連冠】伸縮棚 積み重ね 幅 27-108cm 高さ 22-50cm 奥行 24cm 42cm 伸縮ラック クローゼット 押入れ 通気性 収納 防水 丈夫 頑丈 整理棚 シンク下 ワイド 空間活用 省スペース キッチンラック 空きスペース 隙間 新生活",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tz2j8.8dcsq5e4.g00tz2j8.8dcsr804/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foutgreenlife%2Fog000190%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foutgreenlife%2Fi%2F10000469%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/23から16日。棚の内寸から畳んだ後の補充動線へ。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261209-1730",
+      "scheduledAt": "2026-12-09T17:30:00+09:00",
+      "text": "夕飯の味見って、作ってる人だけ先に立ったまま一口食べられる特典みたい。できればそのあと座って、温かいうちに食べるところまでセットにしたい🥄",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/6レンジ投稿49Viewsを受け、調理途中の小さな本音。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261209-2000",
+      "scheduledAt": "2026-12-09T20:00:00+09:00",
+      "text": "PR｜ブロックと積み木、遊ぶたびに全部混ざると、次に出すときが大仕事。折りたたみ式の収納ボックスを選ぶなら、よく遊ぶ一種類が収まる内寸と、子どもが取り出しやすい高さを見ておきたい。",
+      "postType": "商品",
+      "productName": "【あす楽】【楽天1位2冠】【5個組】スタッキング 収納ボックス 折りたたみ 2サイズ ラック 積み重ね 大容量 軽い 整理整頓 収納 便利グッズ 引き出し 収納ケース 収納ボックス コンパクト 省スペース 一人暮らし 新生活 シンプル オシャレ 子ども部屋 衣類収納 小物収納 白",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tpvl8.8dcsq8a9.g00tpvl8.8dcsr655/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fownlife%2Ftw000207%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fownlife%2Fi%2F10000626%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/23から16日。工作の仮置きから遊びの種類別の戻し先へ。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261209-2100",
+      "scheduledAt": "2026-12-09T21:00:00+09:00",
+      "text": "夜、食卓の下のパンくずを見つけても、部屋じゅう掃除する気力までは出ない。椅子を一脚引いて、その下だけ拾ったら今日は閉店🪑",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "小さく区切る掃除を食卓で検証。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
     }
   ]
 }
