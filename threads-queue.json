@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T21:34:31+09:00",
+  "updatedAt": "2026-12-09T21:30:30+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4390,6 +4390,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "小さく区切る掃除を食卓で検証。公開後24/48時間のリンク掲載・閲覧・読者反応を比較。楽天日別の売上・報酬・クリックは別評価。"
+    },
+    {
+      "reservationId": "KAI-20261210-0900",
+      "scheduledAt": "2026-12-10T09:00:00+09:00",
+      "text": "子どもが描いた絵を渡されて「何を描いたの？」と聞く前に、まず向きが合ってるか確かめたい。上下を間違えると話が最初からになる🎨",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "親子の会話のあるある。24/48時間の掲載・閲覧・読者反応を確認、楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261210-1130",
+      "scheduledAt": "2026-12-10T11:30:00+09:00",
+      "text": "PR｜網戸掃除、大掃除の最後まで取っておくと気が重い。気になる一枚から始めるなら、ロングタイプの網戸ブラシも候補に。手が届く場所で、窓枠に当たらず動かせる幅かを見て選びたい。",
+      "postType": "商品",
+      "productName": "【メーカー直販】エチケットブラシ de 網戸掃除 ロング 網戸ワイパー 網戸クリーナー お掃除ワイパー 網戸 お掃除 ローラー 網戸ブラシ 掃除ブラシ ロング 掃除道具 掃除グッズ 掃除用品 時短 便利グッズ 網戸 お手入れ ギフト対応 大掃除 N20 N21",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00te5j8.8dcsq6c1.g00te5j8.8dcsreed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponseal%2F005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponseal%2Fi%2F10000006%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/26から14日。上角への届き方から、窓枠内での取り回しへ。24/48時間の掲載・閲覧・読者反応を確認、楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261210-1430",
+      "scheduledAt": "2026-12-10T14:30:00+09:00",
+      "text": "PR｜子どもの靴を洗いたい日に、片足ずつしか入らないと地味に手間。マーナの四角いバケツを選ぶなら、洗いたい靴が両方入る底の広さと、水を入れて運べる重さを考えておきたい。",
+      "postType": "商品",
+      "productName": "【マーナ公式】バケツ 5L 10L 蓋つき おしゃれ 四角 洗車 蓋付き ふた付き 目盛り付き 計量 つけ置き洗い 10リットル 靴洗い 洗濯 手洗い 取っ手 スタッキング 重ねる収納 角型 収納ケース 収納ボックス キッチン 長方形 掃除 便利グッズ 大容量 かわいい 白 W697",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10006157%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/25から15日。靴下の予洗いから靴の収まりへ。24/48時間の掲載・閲覧・読者反応を確認、楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261210-1730",
+      "scheduledAt": "2026-12-10T17:30:00+09:00",
+      "text": "夕飯のあと、『これ明日も食べる？』と聞くのは献立相談に見えて、明日の自分を助けるため。返事が「食べる」だと、急に明日がちょっと楽になる🍛",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夕飯作りの本音。反応を同枠で比較。24/48時間の掲載・閲覧・読者反応を確認、楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261210-2000",
+      "scheduledAt": "2026-12-10T20:00:00+09:00",
+      "text": "PR｜水筒は洗えても、ふたとパッキンの乾かし場所が別だと、朝に部品探しが始まりがち。towerのボトルスタンドを選ぶなら、水筒と外した部品を一緒に置けるかを見ておきたい。",
+      "postType": "商品",
+      "productName": "水筒 ジャグボトルスタンド TOWER コップ立て マグボトルスタンド 水切りスタンド 水切り 乾燥 ボトルスタンド 山崎実業 キッチン整理用品 タワー 便利グッズ 暮らし マグボトル 水筒ラック 北欧 【K-Style】 ワイドジャグボトルスタンド 121",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_121_bottle%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10002004%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/25から15日。水筒の高さから部品の置き場所へ。24/48時間の掲載・閲覧・読者反応を確認、楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261210-2100",
+      "scheduledAt": "2026-12-10T21:00:00+09:00",
+      "text": "冬の夜、暖かい部屋で洗濯物をたたもうとカゴごと運んだら、今度はたたむ前にぬくぬくが勝つ。移動まではできたので、今日は半分進んだことに🧺",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "冬の洗濯の本音。24/48時間の掲載・閲覧・読者反応を確認、楽天日別成果は別評価。"
     }
   ]
 }
