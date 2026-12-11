@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T21:31:41+09:00",
+  "updatedAt": "2026-12-11T21:28:13+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4534,6 +4534,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "全部片づけない夜の工夫。24/48時間のリンク掲載・閲覧・読者反応を比較し、楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261212-0900",
+      "scheduledAt": "2026-12-12T09:00:00+09:00",
+      "text": "土曜の朝、誰も急いでないのに、洗濯機の終了音だけが平日と同じテンションで呼んでくる。もうちょっと布団にいさせて😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休日の家事あるある。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261212-1130",
+      "scheduledAt": "2026-12-12T11:30:00+09:00",
+      "text": "PR｜冬のズボン、重ねると下の一枚を取るたびに山が崩れる。パンツラックで一枚ずつ掛けるなら、普段のズボンを折っても床に当たらないかと、クローゼットの扉を開けて手が届くかを確認したい。",
+      "postType": "商品",
+      "productName": "【スーパーSALE限定★クーポンで5％OFF】 スラックス ハンガーラック スリム ズボン 収納 パンツラック ズボンラック 押入れ クローゼット おしゃれ パンツハンガー ズボンハンガー ラック ボトムス ハンガー キャスター付き コンパクト",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r1lt8.8dcsqb4f.g00r1lt8.8dcsr404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-town%2F3s-320043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-town%2Fi%2F10000724%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/28から14日。厚手の間隔から下の服を取り出す不便へ。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261212-1430",
+      "scheduledAt": "2026-12-12T14:30:00+09:00",
+      "text": "PR｜帰省先で小物を洗っても、タオル掛けが空いてないことも。クリップ付き物干しロープを持っていくなら、濡れた小物を掛けられる固定先が二つあるかと、人が通る場所を避けられるかを先に見ておきたい。",
+      "postType": "商品",
+      "productName": "【再入荷】【楽天1位獲得】 洗濯ロープ 物干しロープ 洗濯物干し 物干し 室内物干し 車内物干し 12個クリップ付き 旅行 旅行用 出張 防風 梅雨 キャンプ 室内 屋外 洗濯 洗濯紐 部屋干し 伸縮 物干し竿 携帯 便利 海外旅行 便利グッズ 1.8m (ブラック) ストッパー付き",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u2ls8.8dcsq310.g00u2ls8.8dcsra51/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsolo-sapiens%2Fss_rope_stp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsolo-sapiens%2Fi%2F10000111%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/28から14日。手袋の乾燥からタオル掛けが埋まる場面へ。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261212-1730",
+      "scheduledAt": "2026-12-12T17:30:00+09:00",
+      "text": "煮物に味がしみるのを待てない夕方ってある。先にごはんと味噌汁を出して、煮物だけ後から合流しても夕飯は始められる🍚",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夕方の段取りを一つ省く話。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261212-2000",
+      "scheduledAt": "2026-12-12T20:00:00+09:00",
+      "text": "PR｜お風呂のボトルを置く棚、選ぶときは本数を数えるだけでなく、ポンプを押す手の分も空けたい。マグネット式ラックを検討するなら、磁石が付く壁か、置く物の重さが耐荷重内かも確認。",
+      "postType": "商品",
+      "productName": "【20%OFF★12/11 1:59迄】 さび予防 ステンレス 浴室 ラック マグネット 強力 シャンプーラック マグネットラック バスラック お風呂 キッチン おもちゃ 収納 浴室ラック キッチン収納 浴室収納 ステンレス 冷蔵庫 洗 水切り シルバー マグネットバスルームラック",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0p38.8dcsqcf5.g00s0p38.8dcsr6b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fr0579%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-risecreation%2Fi%2F10005233%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "10/23から50日。収納本数から手元の余白へ。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261212-2100",
+      "scheduledAt": "2026-12-12T21:00:00+09:00",
+      "text": "子どもが寝たあと、リビングの電気を消してからおもちゃを見つけると負けた気がする。踏まない場所に寄せたら、今夜の片づけは合格にしよう🌙",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "片づけの終点を具体化。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
     }
   ]
 }
