@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T21:28:13+09:00",
+  "updatedAt": "2026-12-12T21:30:56+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4606,6 +4606,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "片づけの終点を具体化。24/48時間の掲載と読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261213-0900",
+      "scheduledAt": "2026-12-13T09:00:00+09:00",
+      "text": "日曜の朝に「今日って何するの？」と聞かれても、まだコーヒーの一口目。家族会議はせめて二口目からにしたい☕",
+      "postType": "交流",
+      "productName": "",
+      "linkType": "リンクなし",
+      "productUrl": "",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休日朝の露出枠。家族の期待と親の起動時間のずれを短い独り言で。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261213-1130",
+      "scheduledAt": "2026-12-13T11:30:00+09:00",
+      "text": "PR｜洗面台を拭いたあと、へたったスポンジを見て「替え、あったっけ？」。マーナのPOCOを使っているなら、年末の買い足しリストに交換用だけ入れておく手も。これはリフィルなので、吸盤付きの本体が欲しいときは別です。",
+      "postType": "商品",
+      "productName": "POCO 洗面スポンジ ポコ リフィル 4個セット【マーナ公式】 洗面所 スポンジ 交換用 ミニサイズ 丸形 洗面台 シンク 吸盤 浮かせる収納 コンパクト シンプル 掃除用品 おしゃれ かわいい 便利グッズ 替えスポンジ 丸形スポンジ 引っ越し 新生活 X125",
+      "linkType": "本文リンク",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fx125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10006567%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/29から14日、前回16 Views。買い替えの迷いから年末の消耗品確認へ。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261213-1430",
+      "scheduledAt": "2026-12-13T14:30:00+09:00",
+      "text": "PR｜玄関が狭いと、長傘の置き場を増やすだけでも靴が出しにくくなる。WAVEの折りたたみ式傘ホルダーを選ぶなら、玄関ドアに磁石が付くか、傘を立てたまま開け閉めしてもぶつからないかを先に確認したい。",
+      "postType": "商品",
+      "productName": "【先着半額クーポン】メール便送料無料 傘立て 傘スタンド 折りたたみ マグネット アンブレラホルダー 磁石 収納 玄関 アンブレラスタンド ドア ドア収納 壁収納 アンブレラスタンド 白 黒 ホワイト ブラック コンパクト 省スペース 傘置き おしゃれ 雑貨 WAVE",
+      "linkType": "本文リンク",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qufe8.8dcsq994.g00qufe8.8dcsr28c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-funfun%2Fpro-ets-0246%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifestyle-funfun%2Fi%2F10034711%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "台帳・キュー上の初紹介。玄関の床を使わず置く候補。扉の開閉を判断基準に。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261213-1730",
+      "scheduledAt": "2026-12-13T17:30:00+09:00",
+      "text": "日曜の夕飯、明日の朝のぶんまで考え始めると急にしんどい。冷凍餃子があるなら今日はもうそれで十分。月曜の献立は月曜の自分に任せていいよね🥟",
+      "postType": "交流",
+      "productName": "",
+      "linkType": "リンクなし",
+      "productUrl": "",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夕方の共感枠。夕飯の調理手順でなく翌日まで考える負担を題材に。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261213-2000",
+      "scheduledAt": "2026-12-13T20:00:00+09:00",
+      "text": "PR｜洗濯機の横に棚を置く幅はないけど、洗濯ネットが毎回どこかへ行く。突っ張り式のランドリーラックを検討するなら、上の棚に置きたい物が手を伸ばして取れる高さか、設置場所の天井が突っ張りに対応するかを見ておきたい。",
+      "postType": "商品",
+      "productName": "【LINE追加300円クーポン】ランドリーラック 突っ張り 防水パン 棚 3段 洗濯機ラック 幅60 スリム ランドリー収納 洗面所 収納 伸縮 北欧 おしゃれ ランドリー ラック 脱衣所 洗濯機 隙間 壁面収納 ウォールラック エコー Echo",
+      "linkType": "本文リンク",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pum98.8dcsqa3d.g00pum98.8dcsr954/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F78-3690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10021350%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/29から14日、前回30 Views。詰め替え袋の高さから小物を片手で取れる位置へ。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261213-2100",
+      "scheduledAt": "2026-12-13T21:00:00+09:00",
+      "text": "月曜の持ち物、「袋に入れた」と「玄関まで持ってきた」の間に、けっこう深い谷がある。日曜の夜はその谷だけ越えたら、あとは座ろう🎒",
+      "postType": "交流",
+      "productName": "",
+      "linkType": "リンクなし",
+      "productUrl": "",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夜の露出枠。月曜支度の残り一手をユーモアで示す。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
     }
   ]
 }
