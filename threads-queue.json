@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T21:30:56+09:00",
+  "updatedAt": "2026-12-13T21:28:47+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4678,6 +4678,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "夜の露出枠。月曜支度の残り一手をユーモアで示す。 24/48時間のリンク掲載・Views・読者反応を確認。楽天日別成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261214-0900",
+      "scheduledAt": "2026-12-14T09:00:00+09:00",
+      "text": "月曜の朝の「ハンカチ入れた？」、聞いた側も自分のハンカチを忘れてることがある。まず自分のポケットを確認しよう😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "朝の露出枠、忘れ物のあるある。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261214-1130",
+      "scheduledAt": "2026-12-14T11:30:00+09:00",
+      "text": "PR｜煮物の途中で、油としょうゆを取りに台所を行ったり来たり。towerのコンロ横調味料ラックを検討するなら、料理中に使うものだけ先に並べて、必要な幅を見積もると選びやすい。コンロとの距離は設置条件を確認してから。",
+      "postType": "商品",
+      "productName": "【アメトークで紹介】［ コンロ横調味料ラック タワー ／ 調味料ラック シリーズ ］山崎実業 tower 隠せる調味料ラック 調味料 油 醤油 引き出し キッチン収納 隙間収納 調味料入れ 調味料ストッカー 2段 棚 マグネット スパイスラック 大容量 汚れ防止 シンク上",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l8.8dcsqe33.g00qb0l8.8dcsr72f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz23may30h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015243%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/29から15日。ボトルの高さから、調理中の往復を減らすための選び方へ。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261214-1430",
+      "scheduledAt": "2026-12-14T14:30:00+09:00",
+      "text": "PR｜年末のお風呂掃除、鏡の水滴だけなら大掃除の一日を待たなくてもいいかも。towerの水切りワイパーを選ぶなら、鏡の幅と蛇口まわりのすき間を見ておきたい。広い面と狭いところでは、動かしやすい幅が違う。",
+      "postType": "商品",
+      "productName": "特典あり 楽天1位 tower《 山崎実業 マグネット水切りワイパー タワー S/標準/ロング　引っ掛け 水切りワイパー タワー S/M/L 》ハンドワイパー シリコン スキージー 窓拭きワイパー お風呂掃除 浴室 ガラス 鏡 5451 2005 10938 10940 10942 公式 白 黒 おしゃれ 新商品",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-5451%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10004347%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/28から16日。収納位置から、掃除する面に合う幅へ。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261214-1730",
+      "scheduledAt": "2026-12-14T17:30:00+09:00",
+      "text": "夕方の「おなかすいた」が早すぎる日は、夕飯を早めるより先にバナナを半分。台所に立ったままの大人にも、残り半分をどうぞ🍌",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夕方の家事育児の共感。大人もひと息つく場面。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261214-2000",
+      "scheduledAt": "2026-12-14T20:00:00+09:00",
+      "text": "PR｜ぬいぐるみを床に並べて遊ぶのは楽しいけど、掃除機をかける日は一度ぜんぶ移動。吊り下げ式のルームモックを候補にするなら、固定できる場所と耐荷重、それから子どもが手を伸ばして引っ張らない位置かを先に確認したい。",
+      "postType": "商品",
+      "productName": "吊り下げ収納 ルームモック ハンモック おもちゃ 収納 隙間収納 （ ぬいぐるみ おしゃれ 吊り下げ 小物収納 ネット 吊り下げラック デッドスペース 見せる収納 おもちゃ収納 インテリア クローゼット ランドリー 小物 タオル 隙間 ）",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7288.8dcsqe27.g00q7288.8dcsr694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F294996%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10101403%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/30から14日。前回49 Views。飾り分けから床掃除のたびの移動へ。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261214-2100",
+      "scheduledAt": "2026-12-14T21:00:00+09:00",
+      "text": "寝る前に洗い物を全部やる元気がない日は、明日の朝に使うマグだけ洗えたらじゅうぶん。残りは明るいうちの自分に託そう🫖",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夜の露出枠。家事を終わらせる基準を下げる独り言。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
     }
   ]
 }
