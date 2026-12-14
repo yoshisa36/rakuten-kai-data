@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:28:47+09:00",
+  "updatedAt": "2026-12-14T21:32:48+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4750,6 +4750,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "夜の露出枠。家事を終わらせる基準を下げる独り言。 24/48時間でリンク掲載と閲覧・読者反応を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261215-0900",
+      "scheduledAt": "2026-12-15T09:00:00+09:00",
+      "text": "朝の支度、子どもの靴下を探してたはずなのに、途中で自分のスマホも見失う。探しものが増える方式、そろそろやめたい😂",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "朝の露出枠。支度中に探しものが増えるあるある。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261215-1130",
+      "scheduledAt": "2026-12-15T11:30:00+09:00",
+      "text": "PR｜空き缶とペットボトル、どっちかだけ先にいっぱいになりがち。ケユカの前開き分別ボックスを選ぶなら、段数を決める前に、一週間でどちらが多く出るか見ておくと使い分けを考えやすい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【KEYUCA公式店】ケユカ rectie ボックス3段/2段[収納ボックス ゴミ箱 プラスチック 3段 2段 前開き フラップ 分別 おしゃれ ごみ箱 ダストボックス ごみばこ キッチン キッチンごみ箱 隙間収納 薄型 収納 分別ごみ箱 省スペース 隙間 リビング ストッカー キャスター付き]",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00reyl8.8dcsq07a.g00reyl8.8dcsrb03/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeyuca%2F3300305%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeyuca%2Fi%2F10021051%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "11/25から20日。袋を外す余裕から、分別ごとの量で選ぶ視点へ。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261215-1430",
+      "scheduledAt": "2026-12-15T14:30:00+09:00",
+      "text": "PR｜ブロック遊び、床に広げるとごはんの時間に片づけが大仕事。ふたが基礎板になる霜山の収納ボックスなら、広げる場所を小さく決める候補に。買う前に、手持ちのブロックがふたの規格に合うか確認を。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【10％OFF 全品対象】【レビューでカトラリーセットプレゼント】折りたたみ レゴブロック収納ボックス おもちゃ箱 レゴ 収納 ブロック収納 デュプロ 基礎板 蓋付 収納ケース おもちゃ 収納 大容量 レゴブロック テーブル lego LEGO プラスチック 子供 親子 ベビー 霜山",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uddb8.8dcsq884.g00uddb8.8dcsr04e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fignis%2F2111sd350%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fignis%2Fi%2F10000376%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "11/22から23日。パーツを分ける話から、遊ぶ範囲を決める工夫へ。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261215-1730",
+      "scheduledAt": "2026-12-15T17:30:00+09:00",
+      "text": "夕飯、包丁とまな板を出すところからもう面倒な日もある。豆腐をスプーンで取り分けたら一皿できたことにしよう🥄",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夕方の共感枠。調理器具を出さない手抜き。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261215-2000",
+      "scheduledAt": "2026-12-15T20:00:00+09:00",
+      "text": "PR｜お風呂掃除のスプレー、床に置くと床を洗うたびに持ち上げることになる。towerのマグネット式ホルダーを検討するなら、掛けたボトルが扉に当たらず、子どもの手も届かない位置を先に探しておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "tower《 山崎実業 マグネットスプレーボトルハンガー タワー 》スプレーボトルホルダー 浮かせる収納 引っ掛ける スプレーフック ラック マグネット収納 お風呂収納 お風呂場 バスルーム 防カビ対策 ヌメリ対策 水切り 掃除 壁掛け シンプル 公式 白 黒 9916 9917 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-9916%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10002807%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/1から14日。ボトル自体の適合から、床掃除と扉の動線へ。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261215-2100",
+      "scheduledAt": "2026-12-15T21:00:00+09:00",
+      "text": "洗濯物を全部たたむ元気がない夜、明日使うタオルだけ抜き出しておくと、残りの山がちょっと許せる。あとは明日の仕事でいい🧺",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夜の露出枠。たたむ前に必要分を取り分ける話。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
     }
   ]
 }
