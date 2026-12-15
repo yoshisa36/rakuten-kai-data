@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T21:32:48+09:00",
+  "updatedAt": "2026-12-15T21:27:37+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4822,6 +4822,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "夜の露出枠。たたむ前に必要分を取り分ける話。 24/48時間でリンク掲載・Views・いいね・読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261216-0900",
+      "scheduledAt": "2026-12-16T09:00:00+09:00",
+      "text": "冬の朝、子どもを着替えさせた時点で一仕事終わった気になる。まだ自分がパジャマなの、そこから思い出す😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "冬の朝支度の共感。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261216-1130",
+      "scheduledAt": "2026-12-16T11:30:00+09:00",
+      "text": "PR｜洗面所のタオル、畳んだそばから家族が使うなら、きれいに積むより取りやすい方がよさそう。薄型のランドリー収納を選ぶなら、いつもの畳み方でタオルが収まる奥行きか、先に測っておきたい。",
+      "postType": "商品",
+      "productName": "【11日10時まで3000円OFF】 薄型 ランドリー 収納 ラック [ 幅45・幅60・幅75 ]完成品 日本製 洗面所収納 洗面所 脱衣場 脱衣所 ランドリーラック ランドリー収納 サニタリーラック ランドリーチェスト スリム 薄い 収納 省スペース サニタリー タオル収納 木製",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sczq8.8dcsq6d0.g00sczq8.8dcsr42b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcraftpark-k5-shop%2Fsir-712%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcraftpark-k5-shop%2Fi%2F10001004%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/1以来15日。パジャマの配置から、普段の畳み方で必要な奥行きを考える話へ。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261216-1430",
+      "scheduledAt": "2026-12-16T14:30:00+09:00",
+      "text": "PR｜洗面ボウルの黒ずみが気になっても、研磨パッドを買う前に素材の確認から。エコピカ ブルーは陶器・タイル向け。コーティングの有無や使える面が分からないなら、まず洗面台の説明書を見ておきたい。",
+      "postType": "商品",
+      "productName": "頑固な 陶器汚れ をガッチリ落とす 洗剤いらず 経済的な エコピカ ブルー 【ゆうパケット 送料無料】 浴室 タイル 陶器 洗面ボール 水垢 輪ジミ 黒ズミ 洗面所 清掃用品 研磨パッド 業務用 ホワイトアルミナ タイル磨き 陶器磨き 大掃除 大掃除便利グッズ 大掃除グッズ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvh98.8dcsqe55.g00qvh98.8dcsr9b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwatasinoseikatu%2F10000891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwatasinoseikatu%2Fi%2F10000891%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/30以来16日。年末掃除での素材確認を、購入前の判断に絞る。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261216-1730",
+      "scheduledAt": "2026-12-16T17:30:00+09:00",
+      "text": "夕飯を盛ったあとに『お皿、それじゃない』が来ると、献立より器の方が難しい日もあるなと思う。洗い物を増やしたくない大人と、お気に入りで食べたい子ども🍽️",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "食卓の小さなすれ違い。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261216-2000",
+      "scheduledAt": "2026-12-16T20:00:00+09:00",
+      "text": "PR｜濡れた傘を玄関に置くなら、置ける幅だけじゃなく、たまった水を捨てるときの手間も気になる。水受けトレー付きの傘立て「パディ」を検討するなら、靴をよけずにトレーを手入れできる向きかも見ておきたい。",
+      "postType": "商品",
+      "productName": "傘立て アンブレラスタンド おしゃれ かわいい 北欧 コンパクト スリム 省スペース 水受けトレー お手入れ簡単 収納 玄関収納 天然木 子供 アンティーク ヴィンテージ シンプル ミッドセンチュリー ナチュラル 一人暮らし 家族 パディ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qufe8.8dcsq994.g00qufe8.8dcsr28c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-funfun%2Fpro-ets-0229%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifestyle-funfun%2Fi%2F10034406%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "11/26以来20日、前回32 Views。傘の長さから水受けの手入れへ。12/13のドア取付型とは別商品。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261216-2100",
+      "scheduledAt": "2026-12-16T21:00:00+09:00",
+      "text": "おもちゃの電池が切れた夜、『明日替えよう』だけだと明日の自分も忘れそう。必要な電池の種類だけスマホに残せたら、今夜はそこまでで十分🔋",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夜の省力化。買い物メモを一つだけ残す。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
     }
   ]
 }
