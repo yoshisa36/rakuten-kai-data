@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:27:37+09:00",
+  "updatedAt": "2026-12-16T21:34:49+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -4894,6 +4894,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "夜の省力化。買い物メモを一つだけ残す。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261217-0900",
+      "scheduledAt": "2026-12-17T09:00:00+09:00",
+      "text": "朝の『上着着て』、言った瞬間に子どもが床に座り込むと、こっちも座りたくなる。出発前にもう一回休憩したいのは大人も同じ🧥",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "朝の露出枠。冬の外出支度の本音。 投稿後24/48時間で掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261217-1130",
+      "scheduledAt": "2026-12-17T11:30:00+09:00",
+      "text": "PR｜シーツの部屋干し、干す場所はあっても、濡れた大きな布を通すところで手が止まりそう。スパイラル式のシーツハンガーを選ぶなら、手持ちのシーツが対応サイズかと、広げて通す作業場所があるかを先に確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "＼楽天ランキング1位獲得！／ シーツハンガー スパイラルハンガー ループハンガー 折りたたみ式 ハンガー 洗濯ハンガー 布団 バスタオル シーツ 便利グッズ 便利 物干しハンガー ハンガーラック 新生活 洗濯 部屋干し 浴室乾燥 省スペース ぐるぐる sp-hanger03",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt7q8.8dcsqb41.g00rt7q8.8dcsrb8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakara-jiang%2Fsp-hanger03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakara-jiang%2Fi%2F10033956%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/3から14日。竿の下の高さから、掛ける前の作業スペースへ。 投稿後24/48時間で掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261217-1430",
+      "scheduledAt": "2026-12-17T14:30:00+09:00",
+      "text": "PR｜絵本を読む場所とおもちゃで遊ぶ場所が同じなら、片づけ先も一か所にできると分かりやすそう。アイリスオーヤマの絵本棚付きラックを選ぶなら、よく読む大きな絵本が収まるかと、設置場所で転倒対策ができるかを確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "★P5倍！11日9：59まで★おもちゃ 収納 ラック 絵本棚 おもちゃ箱 絵本ラック 大容量 おもちゃ収納 キッズ収納 子供部屋 リビング 子供 コンパクト スリム 入学 入園 小学 教科書 ランドセルラック プレゼント アイリスオーヤマ 2段 3段 TKTHR-39R TKTHR26",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qksh8.8dcsqcb0.g00qksh8.8dcsr315/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyarahouse%2F7028488%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyarahouse%2Fi%2F10097342%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/3から14日。箱の見え方から、絵本とおもちゃの置き場をまとめる判断へ。 投稿後24/48時間で掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261217-1730",
+      "scheduledAt": "2026-12-17T17:30:00+09:00",
+      "text": "今日はもう汁物まで作れそうにない、って日は温かいお茶でいい。『あと一品』を足すより、座って食べる時間の方を残したい🍵",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夕飯の品数を減らす本音。 投稿後24/48時間で掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261217-2000",
+      "scheduledAt": "2026-12-17T20:00:00+09:00",
+      "text": "PR｜冬の手袋、片方だけ見当たらない朝を減らしたい。引き出し式のプラストベーシックを玄関近くで使うなら、家族分を一段に入れるか、人ごとに分けるか決めてから幅を選ぶと迷いにくそう。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "収納ケース 引き出し プラスチック 日本製 おしゃれ【プラストベーシック】 幅17cm 幅34cm 幅51cm 奥行45cm ほこりの入りにくい壁タイプ 半透明タイプ クローゼット 押入れ 衣類収納 衣装ケース クリアケース 衣替え 収納ケース 収納ボックス 収納 チェスト ルームチェスト",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r1hl8.8dcsq348.g00r1hl8.8dcsreb7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivewell%2Fst_ptb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivewell%2Fi%2F10002778%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "11/16から31日、前回36 Views。台所の小物から、冬の外出小物の分け方へ。 投稿後24/48時間で掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261217-2100",
+      "scheduledAt": "2026-12-17T21:00:00+09:00",
+      "text": "散らかった部屋を見て『どこからやる？』って固まる夜は、まず床のスリッパだけそろえる。部屋はまだ散らかってるけど、歩く場所はできた🥿",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夜の露出枠。片づけの着地点を一つに。 投稿後24/48時間で掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
     }
   ]
 }
