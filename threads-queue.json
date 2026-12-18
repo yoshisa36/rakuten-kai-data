@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:35:34+09:00",
+  "updatedAt": "2026-12-18T21:28:35+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5038,6 +5038,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "夜の露出枠。買い物支度の小さな着地点。 24/48時間で掲載・閲覧・反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261219-0900",
+      "scheduledAt": "2026-12-19T09:00:00+09:00",
+      "text": "土曜の朝くらいゆっくりしたいのに、子どもにとっては起きたらもう開店。大人の営業時間はもう少し遅めでお願いしたい☕",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休日の朝のあるある。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261219-1130",
+      "scheduledAt": "2026-12-19T11:30:00+09:00",
+      "text": "PR｜子どものごはんが終わったら、お皿を下げる前にテーブルの端までごはん粒。ポケット付きのシリコンマットを選ぶなら、いつものお皿とコップを両方置ける広さか、テーブルの平らな部分を測っておきたい。",
+      "postType": "商品",
+      "productName": "ベビー ランチョンマット ランチマット 離乳食 防水 シリコン 雲 お食事マット プレースマット 赤ちゃん キッズ 受け皿つき ポケット 子供 食べこぼし ベビー食器 撥水 便利グッズ 食洗機 耐熱 出産祝い",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tric8.8dcsq8b1.g00tric8.8dcsr80d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcareland%2Fbp-lmat%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcareland%2Fi%2F10000234%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/5から14日。椅子との干渉から、食器が並ぶ面積へ。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261219-1430",
+      "scheduledAt": "2026-12-19T14:30:00+09:00",
+      "text": "PR｜洗面台の鏡、蛇口のすぐ上だけ拭き残しやすい。マーナの小回りのきくスキージーを検討するなら、鏡と蛇口の間で動かせる幅かを確認。広い鏡を一気に拭く道具と、細かいところ用は分けて考えてもよさそう。",
+      "postType": "商品",
+      "productName": "リニューアル 小回りのきく スキージー【マーナ公式】メール便 水切りワイパー お風呂 スクイジー スクレーパー ヘラ 床用 浴室 壁 窓拭き 結露 ガラス ミニ スリム コンパクト おしゃれ 水滴 バス用品 カビ予防 防カビ 水垢 掃除グッズ 掃除用品 便利グッズ W677",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw607%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10005651%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/5から14日。窓の結露から、蛇口近くの鏡の水滴へ。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261219-1730",
+      "scheduledAt": "2026-12-19T17:30:00+09:00",
+      "text": "晩ごはん、冷蔵庫の残りをちょっとずつ並べたら『選べる夕飯』って呼びたい。温め直しだけで済む日があっていい🍚",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休日夕方の手抜き。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261219-2000",
+      "scheduledAt": "2026-12-19T20:00:00+09:00",
+      "text": "PR｜洗濯前にポケットの中身を出したいけど、洗濯機のふたに置くと開けるときに困る。towerの洗濯機横につける折り畳み棚を一時置きにするなら、取り付け面が磁石に対応するかと、ふたや扉を開けても当たらないかを先に確認したい。",
+      "postType": "商品",
+      "productName": "マグネット 折り畳み棚 TOWER 洗濯機 バスタオル置き 整理棚 パジャマ 着替え置き お風呂 バスタオル 脱衣所 タオル 便利グッズ 日用品雑貨 マグネットラック 収納用品 ホワイト 山崎実業 ブラック 暮らし 北欧 タワー 【K-Style】105 洗濯機横マグネット折り畳み棚",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_105_mr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10001982%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "12/3から16日。入浴後の着替え置きから、洗濯前の小物の一時置きへ。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261219-2100",
+      "scheduledAt": "2026-12-19T21:00:00+09:00",
+      "text": "明日やることを全部書き出すと、寝る前にもう疲れる。『起きたら洗濯機を回す』だけ書いて、あとは朝の頭に任せたい🌙",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "夜の露出枠。明日のメモを一つに絞る。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
     }
   ]
 }
