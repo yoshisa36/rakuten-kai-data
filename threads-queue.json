@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T21:28:35+09:00",
+  "updatedAt": "2026-12-19T21:30:16+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5110,6 +5110,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "夜の露出枠。明日のメモを一つに絞る。 投稿後24/48時間の掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261220-0900",
+      "scheduledAt": "2026-12-20T09:00:00+09:00",
+      "text": "日曜の朝、子どもに「今日はどこ行く？」と聞かれて、まず洗濯物の山が目に入る。行き先を決める前に、その山だけ見なかったことにしたい😂",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "休日朝の共感。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261220-1130",
+      "scheduledAt": "2026-12-20T11:30:00+09:00",
+      "text": "PR｜バナナの房、買ってきた日は大きくて、置く場所が意外とむずかしい。ケユカのSalmoバナナスタンドを選ぶなら、普段買う房を掛けたとき、下の台につかず置けそうかを見ておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【KEYUCA公式店】ケユカ Salmo バナナスタンド[バナナツリー ステンレス バナナ掛け バナナハンガー おしゃれ シンプル プレゼント バナナ ツリー バナナホルダー スタンド ハンガー ホルダー 吊り下げ キッチン雑貨 キッチン 便利グッズ ディスプレイ 卓上 吊るす収納]",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00reyl8.8dcsq07a.g00reyl8.8dcsrb03/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeyuca%2F3500450%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeyuca%2Fi%2F10020019%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/6から14日。一本の取りやすさから、房と台の間の高さへ。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261220-1430",
+      "scheduledAt": "2026-12-20T14:30:00+09:00",
+      "text": "PR｜湯船は洗ったのに、壁の下の方だけあと回しになりがち。マーナの水ピカ バススポンジを選ぶなら、気になる面の材質に使えるかと、手が届く範囲を先に確認。届きにくい場所なら柄付きも候補に。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "水ピカ バススポンジ 【マーナ公式】お風呂掃除 スポンジ 洗剤不要 風呂 洗い 便利グッズ 洗剤なし 浴室 浴槽 鏡 壁 水垢落とし 水あか バススポンジ ウロコ取り おしゃれ 掃除道具 掃除用品 浴室掃除 吊り下げ 風呂用スポンジ・ブラシ 日本製 W686",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10000531%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/6から14日、前回21 Views。浴槽のふちから、壁の手が届く範囲へ。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261220-1730",
+      "scheduledAt": "2026-12-20T17:30:00+09:00",
+      "text": "休日の夕飯、きれいに盛る元気はないけど、買ってきたコロッケをトースターで温め直す元気ならある。今日はそこが頑張りどころ🥢",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "惣菜に一手だけかける話。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261220-2000",
+      "scheduledAt": "2026-12-20T20:00:00+09:00",
+      "text": "PR｜洗濯ネット、大小まとめて入れると小さいものだけ奥にいきがち。洗濯機横の18cm幅の引き出し収納を選ぶなら、大きいネットを普段のたたみ方で入れられる内寸か、先に見ておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "隙間収納 18cm 引出し 4段/3段 段差をまたげる専用脚 隙間ストッカー 中が透けない隙間ストッカー スリムストッカー すきま すき間 ラック 防水パン 洗面所収納 洗濯機横 収納 ランドリー収納 日本製 【送料無料】",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui98.8dcsqb62.g00pui98.8dcsra7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fqs102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10016213%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/5から15日。防水パンの段差から、洗濯ネットを収める内寸へ。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261220-2100",
+      "scheduledAt": "2026-12-20T21:00:00+09:00",
+      "text": "月曜の朝に使うコップ、夜のうちに一つだけ出しておく。寝る前にできる準備がそれだけでも、眠い朝にはちょっとありがたい🥛",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夜の露出枠。朝の支度を一つ減らす。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
     }
   ]
 }
