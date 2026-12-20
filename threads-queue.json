@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:30:16+09:00",
+  "updatedAt": "2026-12-20T21:29:33+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5182,6 +5182,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "夜の露出枠。朝の支度を一つ減らす。 24/48時間で本文リンク掲載・閲覧・読者反応を確認。楽天成果は別集計。"
+    },
+    {
+      "reservationId": "KAI-20261221-0900",
+      "scheduledAt": "2026-12-21T09:00:00+09:00",
+      "text": "月曜の朝、子どもの靴はそろった。自分の靴を履こうとして、そこで初めて左右ちがう靴下に気づく。今日は靴で隠れるということで🧦",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "朝の支度のあるある。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261221-1130",
+      "scheduledAt": "2026-12-21T11:30:00+09:00",
+      "text": "PR｜冷蔵庫の奥から賞味期限ぎりぎりの納豆が出てくると、献立の予定が急に変わる。towerの仕切り付き冷蔵庫トレーを選ぶなら、先に食べるものを手前に寄せておける幅か、よく買うパックで測っておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "tower【 山崎実業 冷蔵庫中収納ケース タワー S / M / L 仕切り付き 】冷蔵庫収納トレー Sサイズ Lサイズ 納豆 豆腐 パック 食品 食材 冷蔵庫中 冷蔵庫内 省スペース すっきり 整理整頓 台所 キッチン 公式 クリア 白 黒 おしゃれ 1475 1476 5762 5763 1477 1478 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qn4o8.8dcsq293.g00qn4o8.8dcsra60/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-5762%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamayuu%2Fi%2F10019787%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/7から14日。副菜決めから、期限の近い食材の見落としへ。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261221-1430",
+      "scheduledAt": "2026-12-21T14:30:00+09:00",
+      "text": "PR｜おもちゃの片づけ、遊びかけのものまで細かく仕分けする余力がない日もある。Pehrの布製ボックスを一時置きにするなら、入れたいものを集めてみて、翌日出すときに底まで手が届く深さか見ておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【スーパーセール 半額】おもちゃ 収納 おしゃれ おむつストッカー 大容量 おもちゃ箱 ボックス 収納ボックス 布 折りたたみ ストレージバッグ かご 棚 北欧 子供 目隠し ストレージボックス ベビー インテリア 出産祝い ペア Pehr Bin Lサイズ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00raaj8.8dcsqac1.g00raaj8.8dcsr1ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcaizu-corporation%2Fca63-bins%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcaizu-corporation%2Fi%2F10003660%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/6から15日。ぬいぐるみ置きから遊びかけの物の一時置きへ。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261221-1730",
+      "scheduledAt": "2026-12-21T17:30:00+09:00",
+      "text": "夕飯の途中で何度も立つと、何を食べたかより何回お茶を取りに行ったかの方が記憶に残りそう。おかわり用の水、先にテーブルに置いておきたい🍽️",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "食事中の行ったり来たりに共感。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261221-2000",
+      "scheduledAt": "2026-12-21T20:00:00+09:00",
+      "text": "PR｜お風呂の床を洗うとき、イスの脚まわりだけ毎回よけるのが地味に面倒。towerの引っ掛け風呂イスを検討するなら、浴室のバーなどが製品の対応条件に合うかと、濡れたイスを無理なく持ち上げられる位置かを見ておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "tower《 山崎実業 引っ掛け風呂イス タワー SH25 / SH30 単品 / セット / キッズ用 SH13 》 座面25cm/30cm/13cm 磁石 子供用 バスチェアー お風呂いす お風呂の椅子 お風呂セット フック 浮かせる収納 フック バススツール 公式 白黒 5383 5378 5526 3607 1763 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-5383-set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10004189%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/7から14日。座面の高さから、床掃除の際の持ち上げやすさへ。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261221-2100",
+      "scheduledAt": "2026-12-21T21:00:00+09:00",
+      "text": "年末の片づけ、引き出しを開けたら懐かしいものが出てきて、気づけば読む時間の方が長い。夜に開ける引き出しは一つまでにしよう📦",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夜の片づけの脱線を題材に。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
     }
   ]
 }
