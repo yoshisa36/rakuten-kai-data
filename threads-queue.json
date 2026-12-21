@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:29:33+09:00",
+  "updatedAt": "2026-12-21T21:29:42+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5254,6 +5254,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "夜の片づけの脱線を題材に。 投稿後24/48時間で本文リンク掲載・閲覧・読者反応を照合。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261222-0900",
+      "scheduledAt": "2026-12-22T09:00:00+09:00",
+      "text": "朝、子どもの上着のポケットから昨日のどんぐりが出てきたら、洗濯前の確認はもう宝探し。空っぽだった日はちょっと拍子抜けしそう🌰",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "朝の育児あるある。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261222-1130",
+      "scheduledAt": "2026-12-22T11:30:00+09:00",
+      "text": "PR｜夕飯のあと、シンクを洗うたびに三角コーナーをどかすのが地味に面倒。吸盤式の折りたたみネットホルダーを選ぶなら、シンクに平らな取り付け面があるか、ネットを外したあと掃除の邪魔にならないかを先に確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【楽天1位★P5倍 生活の便利グッズ！】三角コーナー 浮かせる 本体 三角コーナー いらず 強力吸盤 ステンレス製 水切りネットホルダー 対応 生ごみスタンド 折りたたみ ネット 50枚付き 省スペース キッチンドレイン キッチン雑貨 水槽対応 生ゴミホルダー 生ゴミ処理",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u8568.8dcsq351.g00u8568.8dcsrc4b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaigu188%2Fshort_sieve%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftaigu188%2Fi%2F10000816%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/8から14日。調理中のくず移しから、食後のシンク掃除に変更。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261222-1430",
+      "scheduledAt": "2026-12-22T14:30:00+09:00",
+      "text": "PR｜年末のトイレ掃除、掃除道具を増やす前に、今ある替えブラシが何個あるかだけ確認。towerの替えブラシ収納付きスタンドを検討するなら、使っているブラシの柄が対応するかと、手持ちの替えが無理なく入るかを見ておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "（土・日発送可） [ 替えブラシ収納付き流せるトイレブラシスタンド タワー ] 山崎実業 公式 tower トイレブラシ 収納 5722 5723 / トイレ収納 スリム トイレブラシ立て 掃除道具 タワーシリーズ JGS 最強配送 dej cpj 送料無料",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q98.8dcsq5d4.g00q1q98.8dcsr60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fymj-00845%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10158820%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/8から14日。補充と掃除動線から、手持ちの柄との適合を先に確認する話へ。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261222-1730",
+      "scheduledAt": "2026-12-22T17:30:00+09:00",
+      "text": "カレーの翌日は献立を考えなくていい。昨日の自分が今日の自分に作り置きしてくれたと思うと、残り物もちょっと頼もしい🍛",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夕飯の手抜きに前向きな見方。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261222-2000",
+      "scheduledAt": "2026-12-22T20:00:00+09:00",
+      "text": "PR｜靴箱を見直すなら、棚を買い足す前に、よく履くスニーカーだけ上下に重ねる手も。くつホルダーを選ぶなら、下の靴を取り出すときに上の靴が引っかからないか、つま先の幅と手前の余白も確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【ポイント20倍 12/19(土)20:00〜12/25(金)23:59まで】 くつホルダー 6足分 | コンパクト 靴 収納 隙間収納 玄関 スリム シューズホルダー 靴箱 省スペース くつ シューズ 靴収納 靴ホルダー スニーカー シューズスタンド 収納スタンド 収納グッズ 下駄箱収納 ホルダー",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pm6z8.8dcsqd5c.g00pm6z8.8dcsr183/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froyal3000%2Fb043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froyal3000%2Fi%2F10010218%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "11/10から42日。扉が閉まる高さから、普段の靴を出すときの幅と余白へ。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261222-2100",
+      "scheduledAt": "2026-12-22T21:00:00+09:00",
+      "text": "片づけるつもりで部屋を一周して、結局、空のマグを一個回収しただけ。それでも明日の朝、カピカピのマグに出会わずに済む☕",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夜の小さな達成感。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
     }
   ]
 }
