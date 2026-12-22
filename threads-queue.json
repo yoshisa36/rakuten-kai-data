@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T21:29:42+09:00",
+  "updatedAt": "2026-12-22T21:34:52+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5326,6 +5326,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "夜の小さな達成感。 投稿後24/48時間で本文リンク掲載、閲覧、いいね、読者返信を確認。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261223-0900",
+      "scheduledAt": "2026-12-23T09:00:00+09:00",
+      "text": "冬の朝、布団を出る決心より、冷たい床に足をつける決心の方がいる。スリッパが片方しかないと、もう一度布団に戻る理由までできる🥿",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "冬の朝のあるある。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261223-1130",
+      "scheduledAt": "2026-12-23T11:30:00+09:00",
+      "text": "PR｜年末の台所、よく使うボウルが重ねた山のいちばん下だと、出すだけで一仕事。伸縮棚で上下に分けるなら、棚板の幅だけでなく、ボウルを手前に抜く余白があるかも測っておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "クーポンで【最安 1,780円〜/1点】【あす楽】【楽天1位連冠】伸縮棚 積み重ね 幅 27-108cm 高さ 22-50cm 奥行 24cm 42cm 伸縮ラック クローゼット 押入れ 通気性 収納 防水 丈夫 頑丈 整理棚 シンク下 ワイド 空間活用 省スペース キッチンラック 空きスペース 隙間 新生活",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tz2j8.8dcsq5e4.g00tz2j8.8dcsr804/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foutgreenlife%2Fog000190%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foutgreenlife%2Fi%2F10000469%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/9から14日。タオル収納から、調理道具の出し入れへ。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261223-1430",
+      "scheduledAt": "2026-12-23T14:30:00+09:00",
+      "text": "PR｜冬休みの工作、途中の紙や道具を毎回バラバラにしまうと、続きから始めにくい。積み重ね式の収納ボックスを使うなら、作りかけの紙を折らずに入れられる内寸と、必要な段だけ開けられるかを先に確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【あす楽】【楽天1位2冠】【5個組】スタッキング 収納ボックス 折りたたみ 2サイズ ラック 積み重ね 大容量 軽い 整理整頓 収納 便利グッズ 引き出し 収納ケース 収納ボックス コンパクト 省スペース 一人暮らし 新生活 シンプル オシャレ 子ども部屋 衣類収納 小物収納 白",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tpvl8.8dcsq8a9.g00tpvl8.8dcsr655/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fownlife%2Ftw000207%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fownlife%2Fi%2F10000626%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/9から14日。おもちゃの仕分けから、作りかけの工作の一時置きへ。販売ページは先行予約表記。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261223-1730",
+      "scheduledAt": "2026-12-23T17:30:00+09:00",
+      "text": "夕飯前に子どもが『お手伝いする』と言ったら、お箸を並べる係がちょうどいい。向きがそろってなくても、そのまま食べ始められる🥢",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "年末の食卓で任せやすい一手。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261223-2000",
+      "scheduledAt": "2026-12-23T20:00:00+09:00",
+      "text": "PR｜トイレの輪じみが気になる年末。ピカスティックのような研磨タイプを選ぶ前に、便器の説明書で研磨剤が使える面かを確認したい。素材や表面加工が分からなければ、まず便器メーカーが案内する掃除方法から。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【楽天スーパーSALE最大29倍＆先着クーポン〜エントリーでP10倍+買いまわり19倍!】トイレ掃除 【めざましTVで紹介されました】 尿石 落とし 掃除のプロも愛用 ピカスティック 強力 業務用 五徳 コゲとり IH クリーナー コゲ取り コンロ 五徳掃除 トイレ ブラシ 尿石除去 洗面",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0if8.8dcsqdc7.g00u0if8.8dcsr450/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsevensails%2Fpika_2p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsevensails%2Fi%2F10000001%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/9から14日。五徳のこげから、便器の素材を確認して道具を選ぶ話へ。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261223-2100",
+      "scheduledAt": "2026-12-23T21:00:00+09:00",
+      "text": "年末の『あとで見る紙』が気づくと一山。夜に全部読む元気はなくても、締切がある一枚だけ上に出しておけば、明日の自分が助かる📄",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "夜の露出枠。紙の片づけを一手に絞る。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
     }
   ]
 }
