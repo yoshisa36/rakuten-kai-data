@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "source": "selection-history",
-  "updatedAt": "2026-12-21T23:57:06.033Z",
-  "count": 85,
+  "updatedAt": "2026-12-22T23:57:03.517Z",
+  "count": 86,
   "products": [
     {
       "selectedAt": "2026-12-15T23:57:03.960Z",
@@ -317,9 +317,9 @@
       "selectionReason": "56点 / 様子見 / 子供 収納 × ラック・棚"
     },
     {
-      "selectedAt": "2026-12-13T23:57:57.819Z",
-      "selectedDate": "2026-12-13T15:00:00.000Z",
-      "rank": 4,
+      "selectedAt": "2026-12-22T23:57:02.714Z",
+      "selectedDate": "2026-12-22T15:00:00.000Z",
+      "rank": 3,
       "searchTheme": "省スペース 収納",
       "productType": "靴収納",
       "totalScore": 70,
@@ -327,7 +327,7 @@
       "productName": "シューズラック 10段【送料無料】日本製 靴 収納 大容量 スリム 靴箱 省スペース",
       "price": 2750,
       "shop": "プラスチックの店キララ",
-      "reviewCount": 2848,
+      "reviewCount": 2850,
       "reviewAverage": 4.68,
       "priceScore": 16,
       "reviewScore": 13,
@@ -811,17 +811,17 @@
       "selectionReason": "73点 / 採用候補 / 掃除 便利グッズ × 掃除用品"
     },
     {
-      "selectedAt": "2026-12-14T23:57:02.839Z",
-      "selectedDate": "2026-12-14T15:00:00.000Z",
-      "rank": 1,
+      "selectedAt": "2026-12-22T23:57:02.714Z",
+      "selectedDate": "2026-12-22T15:00:00.000Z",
+      "rank": 2,
       "searchTheme": "クローゼット 収納",
       "productType": "チェスト・引き出し",
       "totalScore": 73,
       "judgment": "様子見",
-      "productName": "【50％オフクーポン】即納 収納ボックス 木製天板 目隠しホワイト 収納ケース チェスト 折りたたみ 収納 ふた付き キャスター付き 5面開き 前開き 27L 40L 53L 82L 屋外 おしゃれ プラスチック 衣装ケース コンテナ ボックス 衣類 布団",
+      "productName": "【50％OFFクーポン】即納 収納ボックス 木製天板 目隠しホワイト 収納ケース チェスト 折りたたみ 収納 ふた付き キャスター付き 5面開き 前開き 27L 40L 53L 82L 屋外 おしゃれ プラスチック 衣装ケース コンテナ ボックス 衣類 布団",
       "price": 2680,
       "shop": "フリーライフ",
-      "reviewCount": 4992,
+      "reviewCount": 5115,
       "reviewAverage": 4.56,
       "priceScore": 16,
       "reviewScore": 13,
@@ -1201,8 +1201,8 @@
       "selectionReason": "66点 / 様子見 / 掃除 便利グッズ × 掃除用品"
     },
     {
-      "selectedAt": "2026-12-07T23:57:07.701Z",
-      "selectedDate": "2026-12-07T15:00:00.000Z",
+      "selectedAt": "2026-12-22T23:57:02.714Z",
+      "selectedDate": "2026-12-22T15:00:00.000Z",
       "rank": 1,
       "searchTheme": "お風呂 収納",
       "productType": "吊り下げ収納",
@@ -1211,7 +1211,7 @@
       "productName": "特典あり《 引っ掛けお風呂バスケット ホワイト 》オリジナル お風呂収納 お風呂用 収納 バーに吊るせる 吊るせる 掛ける 吊り下げ 引っかけ フック ハンギングバスケット おもちゃバスケット シャワーラック 浴室乾燥 物干し 日本製",
       "price": 2970,
       "shop": "BATH ROOM バスルーム",
-      "reviewCount": 2864,
+      "reviewCount": 2867,
       "reviewAverage": 4.73,
       "priceScore": 16,
       "reviewScore": 15,
@@ -2033,9 +2033,9 @@
       "selectionReason": "66点 / 様子見 / トイレ 収納 × ラック・棚"
     },
     {
-      "selectedAt": "2026-12-02T23:57:05.433Z",
-      "selectedDate": "2026-12-02T15:00:00.000Z",
-      "rank": 4,
+      "selectedAt": "2026-12-22T23:57:02.714Z",
+      "selectedDate": "2026-12-22T15:00:00.000Z",
+      "rank": 5,
       "searchTheme": "キッチン 便利グッズ",
       "productType": "ラック・棚",
       "totalScore": 65,
@@ -2213,6 +2213,32 @@
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sx628.8dcsq296.g00sx628.8dcsr167/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-s%2Fzak-27665-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobe-s%2Fi%2F10046313%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "testAxis": "掃除 便利グッズ × 掃除用品",
       "selectionReason": "66点 / 様子見 / 掃除 便利グッズ × 掃除用品"
+    },
+    {
+      "selectedAt": "2026-12-22T23:57:02.714Z",
+      "selectedDate": "2026-12-22T15:00:00.000Z",
+      "rank": 4,
+      "searchTheme": "キッチン 便利グッズ",
+      "productType": "その他",
+      "totalScore": 68,
+      "judgment": "様子見",
+      "productName": "【本日最終日！限定クーポンも！】＼早く買えば良かった！／グリル専用焼き魚トレー ワイド 28×20cm 大型 マーブルコート 穴なし グリル用 魚焼きトレー グリルプレート グリルトレー 魚焼きグリル プレート キッチングッズ 便利 キッチン用品 時短 調理",
+      "price": 1594,
+      "shop": "アイデアグッズのララフェスタ",
+      "reviewCount": 2912,
+      "reviewAverage": 4.68,
+      "priceScore": 20,
+      "reviewScore": 13,
+      "reviewCountScore": 10,
+      "problemScore": 15,
+      "keywordScore": 10,
+      "featureScore": 0,
+      "seasonScore": 0,
+      "itemCode": "le-cure:10002233",
+      "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rlif8.8dcsq864.g00rlif8.8dcsr079/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fle-cure%2Fim-1007123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fle-cure%2Fi%2F10002233%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rlif8.8dcsq864.g00rlif8.8dcsr079/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fle-cure%2Fim-1007123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fle-cure%2Fi%2F10002233%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "testAxis": "キッチン 便利グッズ × その他",
+      "selectionReason": "68点 / 様子見 / キッチン 便利グッズ × その他"
     }
   ]
 }
