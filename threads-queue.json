@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T21:34:52+09:00",
+  "updatedAt": "2026-12-23T21:33:12+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5398,6 +5398,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "夜の露出枠。紙の片づけを一手に絞る。 投稿後24/48時間のリンク掲載・閲覧・いいね・読者返信を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261224-0900",
+      "scheduledAt": "2026-12-24T09:00:00+09:00",
+      "text": "クリスマスイブの朝でも、洗濯機はいつも通り。ピーピー鳴るなら、今日くらいジングルベルで呼んでほしい🎄",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "季節行事といつもの家事。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261224-1130",
+      "scheduledAt": "2026-12-24T11:30:00+09:00",
+      "text": "PR｜魚を焼くのはいいけど、食べ終わってから網を洗うのが面倒な日も。グリル専用の焼き魚トレーを検討するなら、グリルの説明書でトレーを使える機種か、庫内に収まるかを先に確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【本日最終日！限定クーポンも！】＼早く買えば良かった！／グリル専用焼き魚トレー ワイド 28×20cm 大型 マーブルコート 穴なし グリル用 魚焼きトレー グリルプレート グリルトレー 魚焼きグリル プレート キッチングッズ 便利 キッチン用品 時短 調理",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rlif8.8dcsq864.g00rlif8.8dcsr079/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fle-cure%2Fim-1007123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fle-cure%2Fi%2F10002233%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "履歴上初紹介。調理後の片づけが切り口。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261224-1430",
+      "scheduledAt": "2026-12-24T14:30:00+09:00",
+      "text": "PR｜年末の網戸掃除、まずは外さず手が届く一枚から。ロングタイプの網戸ブラシを選ぶなら、網戸の上端に届くだけでなく、柄を動かしても窓枠や家具に当たらないかを見ておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【メーカー直販】エチケットブラシ de 網戸掃除 ロング 網戸ワイパー 網戸クリーナー お掃除ワイパー 網戸 お掃除 ローラー 網戸ブラシ 掃除ブラシ ロング 掃除道具 掃除グッズ 掃除用品 時短 便利グッズ 網戸 お手入れ ギフト対応 大掃除 N20 N21",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00te5j8.8dcsq6c1.g00te5j8.8dcsreed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponseal%2F005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponseal%2Fi%2F10000006%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/10から14日。ブラシ幅から、柄を動かす余白へ。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261224-1730",
+      "scheduledAt": "2026-12-24T17:30:00+09:00",
+      "text": "クリスマスの夕飯、買ってきたものを大皿に移す元気がなければ、パックのままでも乾杯はできる。洗い物が少ないのも立派なごちそう🍗",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "行事の夕飯で無理をしない。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261224-2000",
+      "scheduledAt": "2026-12-24T20:00:00+09:00",
+      "text": "PR｜水筒を洗ったあと、ふたとパッキンだけ翌朝どこに置いたか分からなくなる。towerのワイドジャグボトルスタンドを選ぶなら、本体だけでなく、外したパーツも一緒に置ける余白があるかを確認したい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "水筒 ジャグボトルスタンド TOWER コップ立て マグボトルスタンド 水切りスタンド 水切り 乾燥 ボトルスタンド 山崎実業 キッチン整理用品 タワー 便利グッズ 暮らし マグボトル 水筒ラック 北欧 【K-Style】 ワイドジャグボトルスタンド 121",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_121_bottle%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10002004%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/10から14日。ボトル本体から、外した部品の置き場へ。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261224-2100",
+      "scheduledAt": "2026-12-24T21:00:00+09:00",
+      "text": "プレゼントの包装紙、取っておきたい気持ちと、今夜の片づけを早く終わらせたい気持ちが戦ってる。リボンだけ残すくらいがちょうどいいかも🎁",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "季節の片づけの本音。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
     }
   ]
 }
