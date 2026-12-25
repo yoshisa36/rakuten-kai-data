@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:33:12+09:00",
+  "updatedAt": "2026-12-25T18:15:00+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5470,6 +5470,102 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "季節の片づけの本音。 投稿後24/48時間でリンク掲載・閲覧・読者反応を比較。楽天日別成果は別評価。"
+    },
+    {
+      "reservationId": "KAI-20261225-2000",
+      "scheduledAt": "2026-12-25T20:00:00+09:00",
+      "text": "PR｜年末年始は玄関に靴が増えがち。スリムなシューズラックを選ぶなら、置ける幅だけでなく、普段履く靴の高さや奥行きも測っておきたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【期間限定最大15%OFF】シューズラック スリム 靴箱 靴 収納 靴棚 下駄箱 シューズボックス スリム 省 スペース 大容量 おしゃれ 完成品 竹製 木製 コンパクト 伸縮 折りたたみ 靴 ラック 収納 棚 シューズ収納 シューズラック 8段 7段 6段 5段 4段 2段",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tkj68.8dcsqf4d.g00tkj68.8dcsrd27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsevenlife-hoshioka%2Fzakka-045%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsevenlife-hoshioka%2Fi%2F10000597%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261225-2100",
+      "scheduledAt": "2026-12-25T21:00:00+09:00",
+      "text": "クリスマスが終わると急に年末感が増すよね。今日は片づけを一つだけ終わらせて、あとは明日の自分に任せたい🎄",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261226-0900",
+      "scheduledAt": "2026-12-26T09:00:00+09:00",
+      "text": "年末の朝、掃除する場所を全部書き出すとそれだけで疲れる。まずは玄関の靴をそろえるくらいから始めてもいいよね。",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261226-1130",
+      "scheduledAt": "2026-12-26T11:30:00+09:00",
+      "text": "PR｜洗濯機横の細い隙間、収納に使うなら幅18cmのストッカーも候補に。防水パンの段差や引き出しを開けるスペースまで測ってから選びたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "隙間収納 18cm 引出し 4段/3段 段差をまたげる専用脚 隙間ストッカー 中が透けない隙間ストッカー スリムストッカー すきま すき間 ラック 防水パン 洗面所収納 洗濯機横 収納 ランドリー収納 日本製 【送料無料】",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui98.8dcsqb62.g00pui98.8dcsra7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fqs102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10016213%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261226-1430",
+      "scheduledAt": "2026-12-26T14:30:00+09:00",
+      "text": "PR｜浴室のボトルを床から浮かせたいなら、マグネット式のラックも選択肢。壁に磁石が付くか、使いたいボトルが収まるかを先に確認しておくと選びやすい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "【25%OFF★1/5 23:59迄】 さび予防 ステンレス 浴室 ラック マグネット 強力 シャンプーラック マグネットラック バスラック お風呂 キッチン おもちゃ 収納 浴室ラック キッチン収納 浴室収納 ステンレス 冷蔵庫 洗濯機 水切り シルバー マグネットバスルームラ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0p38.8dcsqcf5.g00s0p38.8dcsr6b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fr0579%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-risecreation%2Fi%2F10005233%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261226-1730",
+      "scheduledAt": "2026-12-26T17:30:00+09:00",
+      "text": "大掃除中に懐かしいものを見つけると、片づけが急に思い出鑑賞会になる。今日は時間を決めて進めたいところ😂",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261226-2000",
+      "scheduledAt": "2026-12-26T20:00:00+09:00",
+      "text": "PR｜お風呂の椅子を洗ったあと、置き場所に迷うなら引っ掛けられるタイプも候補。座面の高さと、掛けたい場所の形状を確認して選びたい。",
+      "postType": "商品",
+      "linkType": "本文リンク",
+      "productName": "tower《 山崎実業 引っ掛け風呂イス タワー SH25 / SH30 単品 / セット / キッズ用 SH13 》 座面25cm/30cm/13cm 磁石 子供用 バスチェアー お風呂いす お風呂の椅子 お風呂セット フック 浮かせる収納 フック バススツール 公式 白黒 5383 5378 5526 3607 1763 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-5383-set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10004189%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261226-2100",
+      "scheduledAt": "2026-12-26T21:00:00+09:00",
+      "text": "年末の片づけ、終わった場所を数えるほうが気持ちがラクかも。まだ残っている場所は明日考えよう。今日もお疲れさま🌙",
+      "postType": "交流",
+      "linkType": "リンクなし",
+      "productName": "",
+      "productUrl": "",
+      "status": "承認待ち",
+      "approvalStatus": "approved",
+      "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
     }
   ]
 }
