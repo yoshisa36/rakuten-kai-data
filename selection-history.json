@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "selection-history",
-  "updatedAt": "2026-12-24T23:57:04.111Z",
+  "updatedAt": "2026-12-25T23:57:03.361Z",
   "count": 86,
   "products": [
     {
@@ -83,17 +83,17 @@
       "selectionReason": "71点 / 採用候補 / 洗面所収納 × チェスト・引き出し"
     },
     {
-      "selectedAt": "2026-12-16T23:57:02.985Z",
-      "selectedDate": "2026-12-16T15:00:00.000Z",
-      "rank": 2,
+      "selectedAt": "2026-12-25T23:57:02.623Z",
+      "selectedDate": "2026-12-25T15:00:00.000Z",
+      "rank": 4,
       "searchTheme": "子供 収納",
       "productType": "子供専用収納",
       "totalScore": 68,
       "judgment": "様子見",
-      "productName": "[枚数限定クーポン配布中! 12/12 10:00-12/17 9:59] ハンガーラック 子供 キッズ ランドセルラック 収納 おもちゃ ラック 引き出し キャスター スリム ハンガー おしゃれ かわいい ワードローブ 子供服 棚 ペット服 衣装ケース コンパクト 省スペース",
+      "productName": "ハンガーラック 子供 キッズ ランドセルラック 収納 おもちゃ ラック 引き出し キャスター スリム ハンガー おしゃれ かわいい ワードローブ 子供服 棚 ペット服 衣装ケース コンパクト 省スペース",
       "price": 7990,
       "shop": "LOWYA(ロウヤ)楽天市場店",
-      "reviewCount": 937,
+      "reviewCount": 938,
       "reviewAverage": 4.15,
       "priceScore": 7,
       "reviewScore": 8,
@@ -161,9 +161,9 @@
       "selectionReason": "78点 / 採用候補 / 省スペース 収納 × 靴収納"
     },
     {
-      "selectedAt": "2026-12-17T23:57:02.671Z",
-      "selectedDate": "2026-12-17T15:00:00.000Z",
-      "rank": 4,
+      "selectedAt": "2026-12-25T23:57:02.623Z",
+      "selectedDate": "2026-12-25T15:00:00.000Z",
+      "rank": 2,
       "searchTheme": "子供 収納",
       "productType": "チェスト・引き出し",
       "totalScore": 69,
@@ -395,8 +395,8 @@
       "selectionReason": "58点 / 様子見 / 子供 収納 × 子供専用収納"
     },
     {
-      "selectedAt": "2026-12-10T23:57:03.692Z",
-      "selectedDate": "2026-12-10T15:00:00.000Z",
+      "selectedAt": "2026-12-25T23:57:02.623Z",
+      "selectedDate": "2026-12-25T15:00:00.000Z",
       "rank": 5,
       "searchTheme": "省スペース 収納",
       "productType": "靴収納",
@@ -525,9 +525,9 @@
       "selectionReason": "57点 / 様子見 / 洗面所収納 × チェスト・引き出し"
     },
     {
-      "selectedAt": "2026-12-14T23:57:02.839Z",
-      "selectedDate": "2026-12-14T15:00:00.000Z",
-      "rank": 2,
+      "selectedAt": "2026-12-25T23:57:02.623Z",
+      "selectedDate": "2026-12-25T15:00:00.000Z",
+      "rank": 3,
       "searchTheme": "玄関収納",
       "productType": "その他",
       "totalScore": 69,
@@ -535,7 +535,7 @@
       "productName": "傘立て アンブレラスタンド おしゃれ かわいい 北欧 コンパクト スリム 省スペース 水受けトレー お手入れ簡単 収納 玄関収納 天然木 子供 アンティーク ヴィンテージ シンプル ミッドセンチュリー ナチュラル 一人暮らし 家族 パディ",
       "price": 4980,
       "shop": "ライフスタイルショップ FUNFUN",
-      "reviewCount": 206,
+      "reviewCount": 207,
       "reviewAverage": 4.66,
       "priceScore": 12,
       "reviewScore": 13,
@@ -1357,9 +1357,9 @@
       "selectionReason": "65点 / 様子見 / 子供 収納 × 子供専用収納"
     },
     {
-      "selectedAt": "2026-12-13T23:57:57.819Z",
-      "selectedDate": "2026-12-13T15:00:00.000Z",
-      "rank": 5,
+      "selectedAt": "2026-12-25T23:57:02.623Z",
+      "selectedDate": "2026-12-25T15:00:00.000Z",
+      "rank": 1,
       "searchTheme": "お風呂 収納",
       "productType": "吊り下げ収納",
       "totalScore": 70,
@@ -1367,7 +1367,7 @@
       "productName": "特典あり《 引っ掛けお風呂バスケット ステンレス レギュラー ワイド 》お風呂収納 オリジナル バーに吊るせる 吊るせる 掛ける 吊り下げ フックが長い おもちゃバスケット おもちゃかご ハンギングバスケット バスラック タオルバー 物干し お風呂場 日本製 シルバー",
       "price": 3300,
       "shop": "BATH ROOM バスルーム",
-      "reviewCount": 5130,
+      "reviewCount": 5144,
       "reviewAverage": 4.77,
       "priceScore": 12,
       "reviewScore": 15,
