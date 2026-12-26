@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:15:00+09:00",
+  "updatedAt": "2026-12-26T21:29:00+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5566,6 +5566,78 @@
       "status": "承認待ち",
       "approvalStatus": "approved",
       "memo": "12/25予約欠落復旧。既存商品候補と紹介履歴を確認。価格・割引の断定なし。"
+    },
+    {
+      "reservationId": "KAI-20261227-0900",
+      "scheduledAt": "2026-12-27T09:00:00+09:00",
+      "text": "冬休みの朝。パジャマで朝ごはんは全然いい。問題は、お昼になってもまだ『朝ごはんの格好』のままなこと😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "露出枠。掃除の話から冬休みの生活感ある独り言へ。"
+    },
+    {
+      "reservationId": "KAI-20261227-1130",
+      "scheduledAt": "2026-12-27T11:30:00+09:00",
+      "text": "PR｜床を拭くときだけ欲しくなるバケツ。普段の置き場所に困るなら、折りたたみ式も候補。買う前に、たたんだ厚さと、広げたときに使いたい雑巾がすすげる底の広さを見ておきたい🪣",
+      "postType": "商品",
+      "productName": "送料無料 折り畳みバケツ 洗い桶 10L 蛇腹式バケツ 折り畳み式 コンパクト 省スペース 掃除用具 折りたたみ式 持ち運び便利 日用品 つけ置き 便利グッズ 掃除 家事 浴室 洗面所 シンプル スタイリッシュ おしゃれ かわいい 青 緑 ピンク",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sx628.8dcsq296.g00sx628.8dcsr167/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-s%2Fzak-27665-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobe-s%2Fi%2F10046313%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除。初紹介候補。容量より使用時と収納時の寸法で選ぶ切り口。"
+    },
+    {
+      "reservationId": "KAI-20261227-1430",
+      "scheduledAt": "2026-12-27T14:30:00+09:00",
+      "text": "PR｜帰省先で子どもの靴下だけ洗いたいとき、洗うより干す場所で迷う。クリップ付きの洗濯ロープを持っていくなら、使っていい場所と固定先を先に確認。干せない場所なら、替えを一組足す方が手軽かも。",
+      "postType": "商品",
+      "productName": "【再入荷】【楽天1位獲得】 洗濯ロープ 物干しロープ 洗濯物干し 物干し 室内物干し 車内物干し 12個クリップ付き 旅行 旅行用 出張 防風 梅雨 キャンプ 室内 屋外 洗濯 洗濯紐 部屋干し 伸縮 物干し竿 携帯 便利 海外旅行 便利グッズ 1.8m (ブラック) ストッパー付き",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u2ls8.8dcsq310.g00u2ls8.8dcsra51/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsolo-sapiens%2Fss_rope_stp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsolo-sapiens%2Fi%2F10000111%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯。前回12/12から15日。帰省時に替えを持参する選択と比較。"
+    },
+    {
+      "reservationId": "KAI-20261227-1730",
+      "scheduledAt": "2026-12-27T17:30:00+09:00",
+      "text": "「今日なに食べたい？」に「なんでもいい」が返ってきた日は、作る人がいちばんラクなやつに一票🙋 おにぎりとインスタントのお味噌汁でも、ちゃんと夕飯。",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理。献立を決める負担に共感する一票形式。"
+    },
+    {
+      "reservationId": "KAI-20261227-2000",
+      "scheduledAt": "2026-12-27T20:00:00+09:00",
+      "text": "PR｜冬休みの着替え、子どもが自分で選べる場所に置きたい。ハンガーと引き出しが一緒になったラックを選ぶなら、いちばんよく着る服に手が届くか、引き出しを手前に開ける余白があるかを見ておきたい。",
+      "postType": "商品",
+      "productName": "ハンガーラック 子供用 収納付き 収納ボックス 4段 キッズ チェスト 子ども部屋 収納 おしゃれ かわいい キャスター付き 引き出し ピンク ブルー 日本製 シーズユニット 小学生 子供服 衣類 ベビー 洋服掛け",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r1lt8.8dcsqb4f.g00r1lt8.8dcsr404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-town%2Fcsiu-4h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-town%2Fi%2F10000821%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "子育て。最後の同URLは12/01。収納量より子どもの手の届きやすさを訴求。"
+    },
+    {
+      "reservationId": "KAI-20261227-2100",
+      "scheduledAt": "2026-12-27T21:00:00+09:00",
+      "text": "寝る前の「明日これ持っていく！」は、朝には全員の記憶から消えがち。忘れたくないものだけ、今のうちに玄関の見えるところへ。未来の自分への置き手紙みたいなもの📝",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "露出枠。片づけの達成感から、翌朝の忘れ物を減らすひと工夫へ。"
     }
   ]
 }
