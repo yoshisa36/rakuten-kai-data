@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:29:00+09:00",
+  "updatedAt": "2026-12-27T21:34:12+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5638,6 +5638,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "露出枠。片づけの達成感から、翌朝の忘れ物を減らすひと工夫へ。"
+    },
+    {
+      "reservationId": "KAI-20261228-0900",
+      "scheduledAt": "2026-12-28T09:00:00+09:00",
+      "text": "年末のゴミ出し、曜日より「この袋を年内に出せる最後の日」が気になる。カレンダーを見たついでに、冷蔵庫の奥の小瓶もそろそろ確認したい🫙",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "露出枠・年末の具体的なあるある"
+    },
+    {
+      "reservationId": "KAI-20261228-1130",
+      "scheduledAt": "2026-12-28T11:30:00+09:00",
+      "text": "PR｜洗面台の水はね、手を洗ったついでにサッと拭けると気がラク。マーナのPOCOをすでに使っていて、スポンジだけ替えたいなら交換用という手も。吸盤ごと欲しいときはセット内容を見ておきたい🫧",
+      "postType": "商品",
+      "productName": "POCO 洗面スポンジ ポコ リフィル 4個セット【マーナ公式】 洗面所 スポンジ 交換用 ミニサイズ 丸形 洗面台 シンク 吸盤 浮かせる収納 コンパクト シンプル 掃除用品 おしゃれ かわいい 便利グッズ 替えスポンジ 丸形スポンジ 引っ越し 新生活 X125",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fx125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10006567%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・12/13から15日。買い直しと交換用の区別"
+    },
+    {
+      "reservationId": "KAI-20261228-1430",
+      "scheduledAt": "2026-12-28T14:30:00+09:00",
+      "text": "PR｜年末の台所、油としょうゆだけ出しておきたいのに、いつの間にか小瓶がずらり。towerのコンロ横調味料ラックを検討するなら、入れたいボトルの高さと、設置場所の熱や周囲の空間を先に確認したい。",
+      "postType": "商品",
+      "productName": "【アメトークで紹介】［ コンロ横調味料ラック タワー ／ 調味料ラック シリーズ ］山崎実業 tower 隠せる調味料ラック 調味料 油 醤油 引き出し キッチン収納 隙間収納 調味料入れ 調味料ストッカー 2段 棚 マグネット スパイスラック 大容量 汚れ防止 シンク上",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l8.8dcsqe33.g00qb0l8.8dcsr72f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz23may30h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015243%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理・12/14から14日。ボトル寸法と設置条件で判断"
+    },
+    {
+      "reservationId": "KAI-20261228-1730",
+      "scheduledAt": "2026-12-28T17:30:00+09:00",
+      "text": "洗濯物をたたむ気力がない日は、ひとまず家族ごとに山を分けるだけでも前進。きれいにたたむのは明日の自分に任せよう🧺",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯・手間を減らす共感"
+    },
+    {
+      "reservationId": "KAI-20261228-2000",
+      "scheduledAt": "2026-12-28T20:00:00+09:00",
+      "text": "PR｜リビングに小さなおもちゃが散らばるなら、遊び終わった分だけポンと戻せるかごも候補。Pehrの布製バスケットを選ぶなら、入れたいおもちゃが収まるかと、子どもが入れやすい置き場所を先に考えたい。",
+      "postType": "商品",
+      "productName": "【スーパーセール 半額】収納ボックス 布 折りたたみ おむつポーチ おしゃれ おもちゃ 収納 ストレージバッグ おむつストッカー ボックス かご 棚 北欧 子供 目隠し ポンポンバスケット ベビー 小物 インテリア 出産祝い ペア Pehr Pin Mサイズ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00raaj8.8dcsqac1.g00raaj8.8dcsr1ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcaizu-corporation%2Fca63-pints%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcaizu-corporation%2Fi%2F10003659%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "子育て・同一URLの既出なし。収納量より片づけの動線"
+    },
+    {
+      "reservationId": "KAI-20261228-2100",
+      "scheduledAt": "2026-12-28T21:00:00+09:00",
+      "text": "明日から頑張るための夜なのに、やることをメモしていたら、メモを書くことが一仕事になりがち。最後に「朝ごはん食べる」を足して、一つ目だけ簡単にしておく☕",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "露出枠・夜のやることメモを軽くする工夫"
     }
   ]
 }
