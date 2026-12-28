@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:34:12+09:00",
+  "updatedAt": "2026-12-28T21:25:46+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5710,6 +5710,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "露出枠・夜のやることメモを軽くする工夫"
+    },
+    {
+      "reservationId": "KAI-20261229-0900",
+      "scheduledAt": "2026-12-29T09:00:00+09:00",
+      "text": "子どもの上着を着せて、さあ出るぞってときに「トイレ」。玄関で一度やる気を脱いで、また着直す感じ😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "外出あるある"
+    },
+    {
+      "reservationId": "KAI-20261229-1130",
+      "scheduledAt": "2026-12-29T11:30:00+09:00",
+      "text": "PR｜年末の窓掃除に水切りワイパーを足すなら、大きな窓を一気に拭きたいか、細い窓にも使いたいかで幅を選びたい。",
+      "postType": "商品",
+      "productName": "特典あり 楽天1位 tower《 山崎実業 マグネット水切りワイパー タワー S/標準/ロング　引っ掛け 水切りワイパー タワー S/M/L 》ハンドワイパー シリコン スキージー 窓拭きワイパー お風呂掃除 浴室 ガラス 鏡 5451 2005 10938 10940 10942 公式 白 黒 おしゃれ 新商品",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-5451%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10004347%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・前回12/14。窓幅で選ぶ"
+    },
+    {
+      "reservationId": "KAI-20261229-1430",
+      "scheduledAt": "2026-12-29T14:30:00+09:00",
+      "text": "PR｜帰省中、汚れた子ども服を一枚だけ手洗いしたいときに、洗濯用のウォッシュバッグという手も。洗いたい服が収まるかと、洗ったあとに干せる場所まで考えておきたい。",
+      "postType": "商品",
+      "productName": "【楽天1位】 洗濯袋 洗濯バッグ 旅行 アウトドア 洗濯 ランドリーバッグ 軽量 コンパクト 手洗い おしゃれ着洗い 泥汚れ 手荒れ 防水 防水バッグ 防災 海外旅行 バックパッカー ウォッシュバッグ 旅行洗濯グッズ 分別洗い 予洗い 旅行 便利グッズ 10L 5L ザブル",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u2ls8.8dcsq310.g00u2ls8.8dcsra51/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsolo-sapiens%2Fss_zablu_2021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsolo-sapiens%2Fi%2F10000011%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯・前回12/11。干す場所も確認"
+    },
+    {
+      "reservationId": "KAI-20261229-1730",
+      "scheduledAt": "2026-12-29T17:30:00+09:00",
+      "text": "冷蔵庫の半端な野菜、ひとつずつ見ると夕飯になる気がしない。まとめて汁物に入れると、急に全員に出番がある🥕",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理・余り野菜"
+    },
+    {
+      "reservationId": "KAI-20261229-2000",
+      "scheduledAt": "2026-12-29T20:00:00+09:00",
+      "text": "PR｜ぬいぐるみで座る場所がなくなりそうなら、吊り下げネットも候補。入れたいぬいぐるみの大きさと、取付場所が説明書の条件に合うかを見ておきたい。",
+      "postType": "商品",
+      "productName": "吊り下げ収納 ルームモック ハンモック おもちゃ 収納 隙間収納 （ ぬいぐるみ おしゃれ 吊り下げ 小物収納 ネット 吊り下げラック デッドスペース 見せる収納 おもちゃ収納 インテリア クローゼット ランドリー 小物 タオル 隙間 ）",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7288.8dcsqe27.g00q7288.8dcsr694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F294996%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10101403%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "子育て・前回12/14。大きさと取付条件"
+    },
+    {
+      "reservationId": "KAI-20261229-2100",
+      "scheduledAt": "2026-12-29T21:00:00+09:00",
+      "text": "新年に向けて何か整えたくなるけど、寝る前くらいは散らかった部屋を見て見ぬふりして、お茶を一杯。片づけの続きは明るくなってからでいい🍵",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "年末の休息"
     }
   ]
 }
