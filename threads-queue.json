@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:25:46+09:00",
+  "updatedAt": "2026-12-29T21:33:54+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5782,6 +5782,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "年末の休息"
+    },
+    {
+      "reservationId": "KAI-20261230-0900",
+      "scheduledAt": "2026-12-30T09:00:00+09:00",
+      "text": "年末の買い出しメモに「牛乳」って書いたあと、冷蔵庫にもう一本あるのを発見。買うものリストの前に、あるもの点検がいる🥛",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "買い出し前のあるある"
+    },
+    {
+      "reservationId": "KAI-20261230-1130",
+      "scheduledAt": "2026-12-30T11:30:00+09:00",
+      "text": "PR｜掃除用スプレーを床に置くと、拭くたびにひと手間。壁に掛けるなら、磁石が付くかと、手持ちのスプレーの首が掛けられる形かを先に確認しておきたい。",
+      "postType": "商品",
+      "productName": "tower《 山崎実業 マグネットスプレーボトルハンガー タワー 》スプレーボトルホルダー 浮かせる収納 引っ掛ける スプレーフック ラック マグネット収納 お風呂収納 お風呂場 バスルーム 防カビ対策 ヌメリ対策 水切り 掃除 壁掛け シンプル 公式 白 黒 9916 9917 YAMAZAKI",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s6708.8dcsq290.g00s6708.8dcsr63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fyj-9916%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10002807%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・前回12/15。手持ちボトルとの相性"
+    },
+    {
+      "reservationId": "KAI-20261230-1430",
+      "scheduledAt": "2026-12-30T14:30:00+09:00",
+      "text": "PR｜年末のごはん作り、鍋を取るたびに手前の物を全部出すのは地味に面倒。シンク下のスライドラックを選ぶなら、配管に当たらないかと、扉を開けて手前に引き出せるかを先に測りたい。",
+      "postType": "商品",
+      "productName": "＼1日限定！全品10％OFFクーポン発行中／楽天1位獲得★ シンク下 収納 スライド ラック キッチン下 ステンレス フライパン 鍋 なべ 棚 引出し キッチンラック 台所収納 引き出しスライドラック 1段 2段式 キッチン隙間収納 スライド引き出し スリム",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00upki8.8dcsq4fa.g00upki8.8dcsr614/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakihome%2Fusr-tier-wth%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakihome%2Fi%2F10000025%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理・前回12/11。配管と引き出しの動線"
+    },
+    {
+      "reservationId": "KAI-20261230-1730",
+      "scheduledAt": "2026-12-30T17:30:00+09:00",
+      "text": "シーツを洗う日は、洗濯機が止まった瞬間より、干す場所に先客がいた瞬間のほうが『やっちゃった』感ある。大物の日は干すところの席取りから🧺",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯・うっかりあるある"
+    },
+    {
+      "reservationId": "KAI-20261230-2000",
+      "scheduledAt": "2026-12-30T20:00:00+09:00",
+      "text": "PR｜冬休みのブロック遊び、片づける直前に『まだ作ってる途中』ってなりがち。ふた付きの収納箱を選ぶなら、ばらしたパーツだけ入れるのか、途中の作品も残したいのかで、内寸の見方が変わりそう。",
+      "postType": "商品",
+      "productName": "【全品10％OFF 4H限定】【レビューでカトラリーセットプレゼント】折りたたみ レゴブロック収納ボックス おもちゃ箱 レゴ 収納 ブロック収納 デュプロ 基礎板 蓋付 収納ケース おもちゃ 収納 大容量 レゴブロック テーブル lego LEGO プラスチック 子供 親子 ベビー 霜山",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uddb8.8dcsq884.g00uddb8.8dcsr04e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fignis%2F2111sd350%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fignis%2Fi%2F10000376%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "子育て・前回12/15。作りかけを残す目線"
+    },
+    {
+      "reservationId": "KAI-20261230-2100",
+      "scheduledAt": "2026-12-30T21:00:00+09:00",
+      "text": "年末の子どもの寝かしつけ、こっちのほうが先に眠くなる日もあるよね。起きてから片づける予定だったものは、朝の自分にそっと引き継ごう🌙",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "育児・年末の手放し"
     }
   ]
 }
