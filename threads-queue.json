@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:33:54+09:00",
+  "updatedAt": "2026-12-30T21:30:47+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5854,6 +5854,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "育児・年末の手放し"
+    },
+    {
+      "reservationId": "KAI-20261231-0900",
+      "scheduledAt": "2026-12-31T09:00:00+09:00",
+      "text": "大晦日の朝、子どもにはいつも通り「おなかすいた」。年末の特別感を出したい気持ちと、いつものトーストで乗り切りたい気持ちが半々🍞",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "普段通りの朝食への共感"
+    },
+    {
+      "reservationId": "KAI-20261231-1130",
+      "scheduledAt": "2026-12-31T11:30:00+09:00",
+      "text": "PR｜シーツを部屋干しすると、物干しの半分が一枚で埋まりがち。らせん型のシーツハンガーを選ぶなら、広げた大きさだけでなく、吊るした下にどれだけ空きがあるかも測っておきたい。",
+      "postType": "商品",
+      "productName": "＼楽天ランキング1位獲得！／ シーツハンガー スパイラルハンガー ループハンガー 折りたたみ式 ハンガー 洗濯ハンガー 布団 バスタオル シーツ 便利グッズ 便利 物干しハンガー ハンガーラック 新生活 洗濯 部屋干し 浴室乾燥 省スペース ぐるぐる sp-hanger03",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt7q8.8dcsqb41.g00rt7q8.8dcsrb8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakara-jiang%2Fsp-hanger03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakara-jiang%2Fi%2F10033956%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯・12/17から14日、下の空間を確認"
+    },
+    {
+      "reservationId": "KAI-20261231-1430",
+      "scheduledAt": "2026-12-31T14:30:00+09:00",
+      "text": "PR｜洗面ボウルの汚れが気になっても、年末の勢いで強くこする前に素材を確認。エコピカのような陶器向けの研磨パッドを検討するなら、ボウルと商品の両方の説明で、素材や表面加工に使えるかを確かめたい。",
+      "postType": "商品",
+      "productName": "頑固な 陶器汚れ をガッチリ落とす 洗剤いらず 経済的な エコピカ ブルー 【ゆうパケット 送料無料】 浴室 タイル 陶器 洗面ボール 水垢 輪ジミ 黒ズミ 洗面所 清掃用品 研磨パッド 業務用 ホワイトアルミナ タイル磨き 陶器磨き 大掃除 大掃除便利グッズ 大掃除グッズ",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvh98.8dcsqe55.g00qvh98.8dcsr9b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwatasinoseikatu%2F10000891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwatasinoseikatu%2Fi%2F10000891%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・12/16から15日、表面加工の適合を判断"
+    },
+    {
+      "reservationId": "KAI-20261231-1730",
+      "scheduledAt": "2026-12-31T17:30:00+09:00",
+      "text": "年越しそばの天ぷら、買ってきたのをのせるだけで十分うれしい。あとは、そばをゆでる係と食べる係の人数が合っていれば完璧🍤",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理・大晦日の手抜きをユーモアに"
+    },
+    {
+      "reservationId": "KAI-20261231-2000",
+      "scheduledAt": "2026-12-31T20:00:00+09:00",
+      "text": "PR｜年始に人が集まると、玄関で傘の置き場所に迷いがち。折りたためるマグネット式の傘ホルダーなら、磁石が付くかと、広げたままドアを開閉できるかを先に見ておきたい。",
+      "postType": "商品",
+      "productName": "【先着半額クーポン】メール便送料無料 傘立て 傘スタンド 折りたたみ マグネット アンブレラホルダー 磁石 収納 玄関 アンブレラスタンド ドア ドア収納 壁収納 アンブレラスタンド 白 黒 ホワイト ブラック コンパクト 省スペース 傘置き おしゃれ 雑貨 WAVE",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qufe8.8dcsq994.g00qufe8.8dcsr28c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-funfun%2Fpro-ets-0246%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifestyle-funfun%2Fi%2F10034711%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "玄関・12/13から18日、来客とドアの動線"
+    },
+    {
+      "reservationId": "KAI-20261231-2100",
+      "scheduledAt": "2026-12-31T21:00:00+09:00",
+      "text": "年越しまで起きていられなくても、明日はちゃんと来る。子どもと一緒に寝落ちしたら、それも平和な年越しということで。よいお年を🌙",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "大晦日の育児と季節の挨拶"
     }
   ]
 }
