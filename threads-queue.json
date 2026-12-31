@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T21:30:47+09:00",
+  "updatedAt": "2026-12-31T21:30:04+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5926,6 +5926,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "大晦日の育児と季節の挨拶"
+    },
+    {
+      "reservationId": "KAI-20270101-0900",
+      "scheduledAt": "2027-01-01T09:00:00+09:00",
+      "text": "あけましておめでとうございます🎍 元日くらい朝はゆっくり…と思っても、子どものおなかは平日ダイヤ。今年も無理なくいきましょう。",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "元日の挨拶と育児の生活感"
+    },
+    {
+      "reservationId": "KAI-20270101-1130",
+      "scheduledAt": "2027-01-01T11:30:00+09:00",
+      "text": "PR｜帰省先で濡れたハンカチや靴下を少しだけ干したいときは、折りたためるピンチハンガーも候補。荷物に足す前に、掛けられる場所と、一度に干したい小物の数を考えておきたい。",
+      "postType": "商品",
+      "productName": "ピンチハンガー トラベル 携帯用 2個セット 旅行 便利グッズ 旅行 洗濯 物干し 洗濯バサミ 折りたたみ 洗濯ハンガー 小物干し コンパクト 軽量 収納ポーチ付 部屋干し 靴下 下着 タオル 出張 ホテル 入院 一人暮らし 車中泊 キャンプ 洗濯グッズ 4色 ポスト投函",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ufg88.8dcsqe9e.g00ufg88.8dcsr970/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhphvnmkt%2F20241106sentakubasami%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhphvnmkt%2Fi%2F10000501%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯・前回12/18から14日。小物の数と掛け場所"
+    },
+    {
+      "reservationId": "KAI-20270101-1430",
+      "scheduledAt": "2027-01-01T14:30:00+09:00",
+      "text": "PR｜子どもの靴を洗う間も洗面台は使いたい。マーナのふた付き角型バケツを選ぶなら、靴が入る底の寸法と、水を入れた状態で無理なく扱える容量をチェックしたい。",
+      "postType": "商品",
+      "productName": "【マーナ公式】バケツ 5L 10L 蓋つき おしゃれ 四角 洗車 蓋つき 目盛り付き 計量 つけ置き洗い 10リットル 靴洗い 洗濯 手洗い 取っ手 スタッキング 重ねる収納 角型 収納ケース 収納ボックス キッチン 長方形 掃除 便利グッズ 大容量 かわいい 白 W697",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10006157%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・前回12/10から22日。底と水を入れた重さ"
+    },
+    {
+      "reservationId": "KAI-20270101-1730",
+      "scheduledAt": "2027-01-01T17:30:00+09:00",
+      "text": "お正月、豪華なごはんが続くと、急に白ごはんと味噌汁が恋しくなる。台所に立つ側からすると、その気分が早めに来てくれると助かる🍚",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理・正月の食事の本音"
+    },
+    {
+      "reservationId": "KAI-20270101-2000",
+      "scheduledAt": "2027-01-01T20:00:00+09:00",
+      "text": "PR｜冬休み、寝る前に読む絵本がソファに積み上がるなら、子どもの手が届く絵本ラックも候補。よく読む大きな絵本が入るかと、戻すところに無理なく手が届くかを見ておきたい。",
+      "postType": "商品",
+      "productName": "おもちゃ 収納 ラック 絵本棚 おもちゃ箱 絵本ラック 大容量 おもちゃ収納 キッズ収納 子供部屋 リビング 子供 コンパクト スリム 入学 入園 小学 教科書 ランドセルラック プレゼント アイリスオーヤマ 2段 3段 TKTHR-39R TKTHR26",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qksh8.8dcsqcb0.g00qksh8.8dcsr315/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyarahouse%2F7028488%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyarahouse%2Fi%2F10097342%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "子育て・前回12/17から15日。絵本を戻す動線"
+    },
+    {
+      "reservationId": "KAI-20270101-2100",
+      "scheduledAt": "2027-01-01T21:00:00+09:00",
+      "text": "新年の目標を考える前に、まず温かいお茶を飲みきりたい。子どもに呼ばれて冷める前に、今日はひと口だけでも熱いうちに🍵",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "育児・自分の時間の小さな本音"
     }
   ]
 }
