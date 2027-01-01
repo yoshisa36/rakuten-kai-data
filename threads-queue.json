@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:30:04+09:00",
+  "updatedAt": "2027-01-01T21:28:32+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -5998,6 +5998,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "育児・自分の時間の小さな本音"
+    },
+    {
+      "reservationId": "KAI-20270102-0900",
+      "scheduledAt": "2027-01-02T09:00:00+09:00",
+      "text": "お正月、子どもに曜日を聞かれて、大人のほうがカレンダーを見る。ごみの日が分からなくなったあたりで、休みを実感する📅",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "正月の曜日感覚あるある"
+    },
+    {
+      "reservationId": "KAI-20270102-1130",
+      "scheduledAt": "2027-01-02T11:30:00+09:00",
+      "text": "PR｜子どものごはん、テーブルを拭いたあとに床にも一粒見つかる。受け皿付きのシリコンマットを選ぶなら、受け皿が手前に出せるか、いつものお皿と一緒に置けるかを見ておきたい。",
+      "postType": "商品",
+      "productName": "ベビー ランチョンマット ランチマット 離乳食 防水 シリコン 雲 お食事マット プレースマット 赤ちゃん キッズ 受け皿つき ポケット 子供 食べこぼし ベビー食器 撥水 便利グッズ 食洗機 耐熱 出産祝い",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tric8.8dcsq8b1.g00tric8.8dcsr80d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcareland%2Fbp-lmat%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcareland%2Fi%2F10000234%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "食事・前回12/19。受け皿と普段の食器の相性"
+    },
+    {
+      "reservationId": "KAI-20270102-1430",
+      "scheduledAt": "2027-01-02T14:30:00+09:00",
+      "text": "PR｜お風呂の床、広い面より椅子の脚まわりが後回しになりがち。浴室床用のハンディブラシを選ぶなら、掃除したい隅に届くかと、磁石でしまいたい壁に付くかを確認したい。",
+      "postType": "商品",
+      "productName": "★注目商品★送料無料 !(定形外) 磁石で浮かせる収納 アズマ工業 浴室床洗い 本体 smart779 浴室床用 掃除ブラシ【 マグネット収納 ハンディ 掃除道具 たわし 簡単 風呂掃除 スポンジ 強力 便利グッズ 】 送料込 150T◇ 浴室床洗い本体",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2un8.8dcsq84f.g00s2un8.8dcsr1a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-plaza%2F10016233%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-plaza%2Fi%2F10016240%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・前回12/18。隅への届き方と置き場所"
+    },
+    {
+      "reservationId": "KAI-20270102-1730",
+      "scheduledAt": "2027-01-02T17:30:00+09:00",
+      "text": "お餅を食べるたびに、しょうゆ派かきなこ派か決めようと思う。結局、最初の一個はしょうゆ、二個目はきなこ。決めなくていい話だった😂",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "正月の食卓の軽いユーモア"
+    },
+    {
+      "reservationId": "KAI-20270102-2000",
+      "scheduledAt": "2027-01-02T20:00:00+09:00",
+      "text": "PR｜洗濯機の上に棚を足すなら、置きたいかごの大きさだけでなく、洗濯機のふたを開けた高さも測っておきたい。突っ張り式は、防水パンや天井が設置条件に合うかも確認。",
+      "postType": "商品",
+      "productName": "【LINE追加300円クーポン】ランドリーラック 突っ張り 防水パン 棚 3段 洗濯機ラック 幅60 ロータイプ かご付き スリム ランドリー収納 洗面所 収納 伸縮 北欧 おしゃれ 脱衣所 洗濯機 隙間 壁面収納 ウォールラック エコー Echo",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pum98.8dcsqa3d.g00pum98.8dcsr954/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F78-3690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10021350%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "洗濯・前回12/13。ふたの開閉を購入判断に"
+    },
+    {
+      "reservationId": "KAI-20270102-2100",
+      "scheduledAt": "2027-01-02T21:00:00+09:00",
+      "text": "正月休みの夜、洗い物を終えた台所に残っているのは、だいたい誰のか分からないコップ。明日からコップに名前を書こうか、一瞬だけ本気で考える🥛",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "家事の小さなあるある"
     }
   ]
 }
