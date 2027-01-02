@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:28:32+09:00",
+  "updatedAt": "2027-01-02T21:33:38+09:00",
   "posts": [
     {
       "reservationId": "KAI-TEST-001",
@@ -6070,6 +6070,78 @@
       "approvalStatus": "approved",
       "status": "承認待ち",
       "memo": "家事の小さなあるある"
+    },
+    {
+      "reservationId": "KAI-20270103-0900",
+      "scheduledAt": "2027-01-03T09:00:00+09:00",
+      "text": "正月休みの終わりが見えてくると、目覚ましを戻すだけで急に現実味が増す。まずは明日の靴下を出しておくくらいから始めたい🧦",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "休み明けの小さな準備"
+    },
+    {
+      "reservationId": "KAI-20270103-1130",
+      "scheduledAt": "2027-01-03T11:30:00+09:00",
+      "text": "PR｜朝ごはん用のバナナ、買った袋のままだと置き場所が曖昧になりがち。ケユカのバナナスタンドを検討するなら、普段買う房を掛けても台に触れないか、出しっぱなしにできる場所があるかを見ておきたい。",
+      "postType": "商品",
+      "productName": "【KEYUCA公式店】ケユカ Salmo バナナスタンド[バナナツリー ステンレス バナナ掛け バナナハンガー おしゃれ シンプル プレゼント バナナ ツリー バナナホルダー スタンド ハンガー ホルダー 吊り下げ キッチン雑貨 キッチン 便利グッズ ディスプレイ 卓上 吊るす収納]",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00reyl8.8dcsq07a.g00reyl8.8dcsrb03/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeyuca%2F3500450%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeyuca%2Fi%2F10020019%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "調理まわり・12/20から14日。房と置き場所"
+    },
+    {
+      "reservationId": "KAI-20270103-1430",
+      "scheduledAt": "2027-01-03T14:30:00+09:00",
+      "text": "PR｜窓の結露、全部拭く気力はなくても、窓枠にたまりそうな分だけ先に取りたい。小さめのスキージーを選ぶなら、窓枠の近くまで動かせる幅か、集めた水を布で受けやすいかを考えておきたい。",
+      "postType": "商品",
+      "productName": "リニューアル 小回りのきく スキージー【マーナ公式】メール便 水切りワイパー お風呂 スクイジー スクレーパー ヘラ 床用 浴室 壁 窓拭き 結露 ガラス ミニ スリム コンパクト おしゃれ 水滴 バス用品 カビ予防 防カビ 水垢 掃除グッズ 掃除用品 便利グッズ W677",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw607%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10005651%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "掃除・12/19から15日。結露の後処理を含めた選び方"
+    },
+    {
+      "reservationId": "KAI-20270103-1730",
+      "scheduledAt": "2027-01-03T17:30:00+09:00",
+      "text": "休み明け前の夕飯、冷蔵庫にあるものを並べたら小鉢ばっかりになる日も。名前を付けるなら、残りもの定食じゃなくて『冷蔵庫の食べ納め定食』🥢",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "食卓の手抜きをユーモアに"
+    },
+    {
+      "reservationId": "KAI-20270103-2000",
+      "scheduledAt": "2027-01-03T20:00:00+09:00",
+      "text": "PR｜子どもをお風呂から出すとき、タオルと着替えだけ手の届くところに置きたい。洗濯機横の折りたたみ棚を選ぶなら、磁石が付く平らな面と、広げたときに通れる余白を確認しておきたい。",
+      "postType": "商品",
+      "productName": "マグネット 折り畳み棚 TOWER 洗濯機 バスタオル置き 整理棚 パジャマ 着替え置き お風呂 バスタオル 脱衣所 タオル 便利グッズ 日用品雑貨 マグネットラック 収納用品 ホワイト 山崎実業 ブラック 暮らし 北欧 タワー 【K-Style】105 洗濯機横マグネット折り畳み棚",
+      "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_105_mr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10001982%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "linkType": "本文リンク",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "育児・12/19から15日。入浴後の動線"
+    },
+    {
+      "reservationId": "KAI-20270103-2100",
+      "scheduledAt": "2027-01-03T21:00:00+09:00",
+      "text": "帰省やお出かけの荷物、全部ほどく気になれない夜は、洗うものだけ先に抜いておく。残りはバッグごと待機。今日は家に着いただけで一仕事🧳",
+      "postType": "交流",
+      "productName": "",
+      "productUrl": "",
+      "linkType": "リンクなし",
+      "approvalStatus": "approved",
+      "status": "承認待ち",
+      "memo": "帰宅後の片づけを軽くする"
     }
   ]
 }
