@@ -1,94 +1,14 @@
 {
   "status": "ok",
   "source": "threads-auto-analysis",
-  "updatedAt": "2027-01-01T20:31:44+09:00",
-  "count": 544,
+  "updatedAt": "2027-01-02T20:30:23+09:00",
+  "count": 550,
   "posts": [
     {
-      "postId": "18037644158684255",
-      "timestamp": "2027-01-01T20:02:53+09:00",
+      "postId": "18139602217666119",
+      "timestamp": "2027-01-02T20:02:51+09:00",
       "postingTime": "20:02",
-      "text": "PR｜冬休み、寝る前に読む絵本がソファに積み上がるなら、子どもの手が届く絵本ラックも候補。よく読む大きな絵本が入るかと、戻すところに無理なく手が届くかを見ておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00qksh8.8dcsqcb0.g00qksh8.8dcsr315/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyarahouse%2F7028488%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyarahouse%2Fi%2F10097342%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
-      "views": 0,
-      "previousViews": null,
-      "viewsIncrease": null,
-      "likes": 0,
-      "likesIncrease": null,
-      "likeRate": 0,
-      "replies": 0,
-      "repliesIncrease": null,
-      "replyRate": 0,
-      "reposts": 0,
-      "repostsIncrease": null,
-      "repostRate": 0,
-      "totalReactionRate": 0,
-      "captureCount": 1
-    },
-    {
-      "postId": "18047657165847376",
-      "timestamp": "2027-01-01T17:32:51+09:00",
-      "postingTime": "17:32",
-      "text": "お正月、豪華なごはんが続くと、急に白ごはんと味噌汁が恋しくなる。台所に立つ側からすると、その気分が早めに来てくれると助かる🍚",
-      "views": 1,
-      "previousViews": null,
-      "viewsIncrease": null,
-      "likes": 0,
-      "likesIncrease": null,
-      "likeRate": 0,
-      "replies": 0,
-      "repliesIncrease": null,
-      "replyRate": 0,
-      "reposts": 0,
-      "repostsIncrease": null,
-      "repostRate": 0,
-      "totalReactionRate": 0,
-      "captureCount": 1
-    },
-    {
-      "postId": "18087175298733139",
-      "timestamp": "2027-01-01T14:32:52+09:00",
-      "postingTime": "14:32",
-      "text": "PR｜子どもの靴を洗う間も洗面台は使いたい。マーナのふた付き角型バケツを選ぶなら、靴が入る底の寸法と、水を入れた状態で無理なく扱える容量をチェックしたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10006157%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
-      "views": 1,
-      "previousViews": null,
-      "viewsIncrease": null,
-      "likes": 0,
-      "likesIncrease": null,
-      "likeRate": 0,
-      "replies": 0,
-      "repliesIncrease": null,
-      "replyRate": 0,
-      "reposts": 0,
-      "repostsIncrease": null,
-      "repostRate": 0,
-      "totalReactionRate": 0,
-      "captureCount": 1
-    },
-    {
-      "postId": "18137519965667764",
-      "timestamp": "2027-01-01T11:32:51+09:00",
-      "postingTime": "11:32",
-      "text": "PR｜帰省先で濡れたハンカチや靴下を少しだけ干したいときは、折りたためるピンチハンガーも候補。荷物に足す前に、掛けられる場所と、一度に干したい小物の数を考えておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00ufg88.8dcsqe9e.g00ufg88.8dcsr970/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhphvnmkt%2F20241106sentakubasami%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhphvnmkt%2Fi%2F10000501%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
-      "views": 3,
-      "previousViews": null,
-      "viewsIncrease": null,
-      "likes": 0,
-      "likesIncrease": null,
-      "likeRate": 0,
-      "replies": 0,
-      "repliesIncrease": null,
-      "replyRate": 0,
-      "reposts": 0,
-      "repostsIncrease": null,
-      "repostRate": 0,
-      "totalReactionRate": 0,
-      "captureCount": 1
-    },
-    {
-      "postId": "18034896335872936",
-      "timestamp": "2027-01-01T09:02:52+09:00",
-      "postingTime": "09:02",
-      "text": "あけましておめでとうございます🎍 元日くらい朝はゆっくり…と思っても、子どものおなかは平日ダイヤ。今年も無理なくいきましょう。",
+      "text": "PR｜洗濯機の上に棚を足すなら、置きたいかごの大きさだけでなく、洗濯機のふたを開けた高さも測っておきたい。突っ張り式は、防水パンや天井が設置条件に合うかも確認。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00pum98.8dcsqa3d.g00pum98.8dcsr954/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F78-3690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10021350%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "views": 2,
       "previousViews": null,
       "viewsIncrease": null,
@@ -105,11 +25,11 @@
       "captureCount": 1
     },
     {
-      "postId": "17882813955574190",
-      "timestamp": "2026-12-31T21:02:51+09:00",
-      "postingTime": "21:02",
-      "text": "年越しまで起きていられなくても、明日はちゃんと来る。子どもと一緒に寝落ちしたら、それも平和な年越しということで。よいお年を🌙",
-      "views": 1,
+      "postId": "17919588117572316",
+      "timestamp": "2027-01-02T17:32:51+09:00",
+      "postingTime": "17:32",
+      "text": "お餅を食べるたびに、しょうゆ派かきなこ派か決めようと思う。結局、最初の一個はしょうゆ、二個目はきなこ。決めなくていい話だった😂",
+      "views": 11,
       "previousViews": null,
       "viewsIncrease": null,
       "likes": 0,
@@ -125,13 +45,93 @@
       "captureCount": 1
     },
     {
-      "postId": "18147360763626141",
-      "timestamp": "2026-12-31T20:02:52+09:00",
+      "postId": "18122721698016939",
+      "timestamp": "2027-01-02T14:32:51+09:00",
+      "postingTime": "14:32",
+      "text": "PR｜お風呂の床、広い面より椅子の脚まわりが後回しになりがち。浴室床用のハンディブラシを選ぶなら、掃除したい隅に届くかと、磁石でしまいたい壁に付くかを確認したい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00s2un8.8dcsq84f.g00s2un8.8dcsr1a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-plaza%2F10016233%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-plaza%2Fi%2F10016240%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "views": 8,
+      "previousViews": null,
+      "viewsIncrease": null,
+      "likes": 0,
+      "likesIncrease": null,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": null,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": null,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 1
+    },
+    {
+      "postId": "18136321105871478",
+      "timestamp": "2027-01-02T11:32:52+09:00",
+      "postingTime": "11:32",
+      "text": "PR｜子どものごはん、テーブルを拭いたあとに床にも一粒見つかる。受け皿付きのシリコンマットを選ぶなら、受け皿が手前に出せるか、いつものお皿と一緒に置けるかを見ておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00tric8.8dcsq8b1.g00tric8.8dcsr80d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcareland%2Fbp-lmat%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcareland%2Fi%2F10000234%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "views": 2,
+      "previousViews": null,
+      "viewsIncrease": null,
+      "likes": 0,
+      "likesIncrease": null,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": null,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": null,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 1
+    },
+    {
+      "postId": "17948950428389729",
+      "timestamp": "2027-01-02T09:02:50+09:00",
+      "postingTime": "09:02",
+      "text": "お正月、子どもに曜日を聞かれて、大人のほうがカレンダーを見る。ごみの日が分からなくなったあたりで、休みを実感する📅",
+      "views": 3,
+      "previousViews": null,
+      "viewsIncrease": null,
+      "likes": 0,
+      "likesIncrease": null,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": null,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": null,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 1
+    },
+    {
+      "postId": "18673245466044448",
+      "timestamp": "2027-01-01T21:02:51+09:00",
+      "postingTime": "21:02",
+      "text": "新年の目標を考える前に、まず温かいお茶を飲みきりたい。子どもに呼ばれて冷める前に、今日はひと口だけでも熱いうちに🍵",
+      "views": 5,
+      "previousViews": null,
+      "viewsIncrease": null,
+      "likes": 0,
+      "likesIncrease": null,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": null,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": null,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 1
+    },
+    {
+      "postId": "18037644158684255",
+      "timestamp": "2027-01-01T20:02:53+09:00",
       "postingTime": "20:02",
-      "text": "PR｜年始に人が集まると、玄関で傘の置き場所に迷いがち。折りたためるマグネット式の傘ホルダーなら、磁石が付くかと、広げたままドアを開閉できるかを先に見ておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00qufe8.8dcsq994.g00qufe8.8dcsr28c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-funfun%2Fpro-ets-0246%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifestyle-funfun%2Fi%2F10034711%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
-      "views": 1,
+      "text": "PR｜冬休み、寝る前に読む絵本がソファに積み上がるなら、子どもの手が届く絵本ラックも候補。よく読む大きな絵本が入るかと、戻すところに無理なく手が届くかを見ておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00qksh8.8dcsqcb0.g00qksh8.8dcsr315/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyarahouse%2F7028488%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyarahouse%2Fi%2F10097342%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "views": 3,
       "previousViews": 0,
-      "viewsIncrease": 1,
+      "viewsIncrease": 3,
       "likes": 0,
       "likesIncrease": 0,
       "likeRate": 0,
@@ -143,6 +143,126 @@
       "repostRate": 0,
       "totalReactionRate": 0,
       "captureCount": 2
+    },
+    {
+      "postId": "18047657165847376",
+      "timestamp": "2027-01-01T17:32:51+09:00",
+      "postingTime": "17:32",
+      "text": "お正月、豪華なごはんが続くと、急に白ごはんと味噌汁が恋しくなる。台所に立つ側からすると、その気分が早めに来てくれると助かる🍚",
+      "views": 1,
+      "previousViews": 1,
+      "viewsIncrease": 0,
+      "likes": 0,
+      "likesIncrease": 0,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": 0,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": 0,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 2
+    },
+    {
+      "postId": "18087175298733139",
+      "timestamp": "2027-01-01T14:32:52+09:00",
+      "postingTime": "14:32",
+      "text": "PR｜子どもの靴を洗う間も洗面台は使いたい。マーナのふた付き角型バケツを選ぶなら、靴が入る底の寸法と、水を入れた状態で無理なく扱える容量をチェックしたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00qtg28.8dcsq73d.g00qtg28.8dcsrc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10006157%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "views": 1,
+      "previousViews": 1,
+      "viewsIncrease": 0,
+      "likes": 0,
+      "likesIncrease": 0,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": 0,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": 0,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 2
+    },
+    {
+      "postId": "18137519965667764",
+      "timestamp": "2027-01-01T11:32:51+09:00",
+      "postingTime": "11:32",
+      "text": "PR｜帰省先で濡れたハンカチや靴下を少しだけ干したいときは、折りたためるピンチハンガーも候補。荷物に足す前に、掛けられる場所と、一度に干したい小物の数を考えておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00ufg88.8dcsqe9e.g00ufg88.8dcsr970/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhphvnmkt%2F20241106sentakubasami%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhphvnmkt%2Fi%2F10000501%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "views": 3,
+      "previousViews": 3,
+      "viewsIncrease": 0,
+      "likes": 0,
+      "likesIncrease": 0,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": 0,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": 0,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 2
+    },
+    {
+      "postId": "18034896335872936",
+      "timestamp": "2027-01-01T09:02:52+09:00",
+      "postingTime": "09:02",
+      "text": "あけましておめでとうございます🎍 元日くらい朝はゆっくり…と思っても、子どものおなかは平日ダイヤ。今年も無理なくいきましょう。",
+      "views": 2,
+      "previousViews": 2,
+      "viewsIncrease": 0,
+      "likes": 0,
+      "likesIncrease": 0,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": 0,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": 0,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 2
+    },
+    {
+      "postId": "17882813955574190",
+      "timestamp": "2026-12-31T21:02:51+09:00",
+      "postingTime": "21:02",
+      "text": "年越しまで起きていられなくても、明日はちゃんと来る。子どもと一緒に寝落ちしたら、それも平和な年越しということで。よいお年を🌙",
+      "views": 1,
+      "previousViews": 1,
+      "viewsIncrease": 0,
+      "likes": 0,
+      "likesIncrease": 0,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": 0,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": 0,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 2
+    },
+    {
+      "postId": "18147360763626141",
+      "timestamp": "2026-12-31T20:02:52+09:00",
+      "postingTime": "20:02",
+      "text": "PR｜年始に人が集まると、玄関で傘の置き場所に迷いがち。折りたためるマグネット式の傘ホルダーなら、磁石が付くかと、広げたままドアを開閉できるかを先に見ておきたい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00qufe8.8dcsq994.g00qufe8.8dcsr28c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-funfun%2Fpro-ets-0246%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifestyle-funfun%2Fi%2F10034711%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
+      "views": 1,
+      "previousViews": 1,
+      "viewsIncrease": 0,
+      "likes": 0,
+      "likesIncrease": 0,
+      "likeRate": 0,
+      "replies": 0,
+      "repliesIncrease": 0,
+      "replyRate": 0,
+      "reposts": 0,
+      "repostsIncrease": 0,
+      "repostRate": 0,
+      "totalReactionRate": 0,
+      "captureCount": 3
     },
     {
       "postId": "18148094125729279",
@@ -162,7 +282,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 2
+      "captureCount": 3
     },
     {
       "postId": "18123585472791365",
@@ -182,7 +302,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 2
+      "captureCount": 3
     },
     {
       "postId": "18044211773853172",
@@ -202,7 +322,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 2
+      "captureCount": 3
     },
     {
       "postId": "18678353194030988",
@@ -210,8 +330,8 @@
       "postingTime": "09:02",
       "text": "大晦日の朝、子どもにはいつも通り「おなかすいた」。年末の特別感を出したい気持ちと、いつものトーストで乗り切りたい気持ちが半々🍞",
       "views": 7,
-      "previousViews": 4,
-      "viewsIncrease": 3,
+      "previousViews": 7,
+      "viewsIncrease": 0,
       "likes": 0,
       "likesIncrease": 0,
       "likeRate": 0,
@@ -222,7 +342,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 2
+      "captureCount": 3
     },
     {
       "postId": "17880650841596977",
@@ -242,7 +362,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 2
+      "captureCount": 3
     },
     {
       "postId": "18148769653557811",
@@ -262,7 +382,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 3
+      "captureCount": 4
     },
     {
       "postId": "18123826318798456",
@@ -282,7 +402,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 3
+      "captureCount": 4
     },
     {
       "postId": "18118111451141343",
@@ -302,7 +422,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 3
+      "captureCount": 4
     },
     {
       "postId": "18139717432673801",
@@ -322,7 +442,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 3
+      "captureCount": 4
     },
     {
       "postId": "18444621946176869",
@@ -342,7 +462,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 3
+      "captureCount": 4
     },
     {
       "postId": "18356968786253848",
@@ -362,7 +482,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 3
+      "captureCount": 4
     },
     {
       "postId": "18116867603573350",
@@ -382,7 +502,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 4
+      "captureCount": 5
     },
     {
       "postId": "17984976054154331",
@@ -402,7 +522,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 4
+      "captureCount": 5
     },
     {
       "postId": "18145466533723226",
@@ -422,7 +542,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 4
+      "captureCount": 5
     },
     {
       "postId": "17962536180313727",
@@ -442,7 +562,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 4
+      "captureCount": 5
     },
     {
       "postId": "17993163152882855",
@@ -462,7 +582,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 4
+      "captureCount": 5
     },
     {
       "postId": "18108382181381286",
@@ -482,7 +602,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 4
+      "captureCount": 5
     },
     {
       "postId": "18437924554144042",
@@ -502,7 +622,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 5
+      "captureCount": 6
     },
     {
       "postId": "18480675979139016",
@@ -522,7 +642,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 5
+      "captureCount": 6
     },
     {
       "postId": "17919785595487049",
@@ -542,7 +662,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 5
+      "captureCount": 6
     },
     {
       "postId": "18347081299277599",
@@ -562,7 +682,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 5
+      "captureCount": 6
     },
     {
       "postId": "18135516208870896",
@@ -582,7 +702,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 5
+      "captureCount": 6
     },
     {
       "postId": "18146801125618459",
@@ -602,7 +722,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 5
+      "captureCount": 6
     },
     {
       "postId": "18152955367604448",
@@ -622,7 +742,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 6
+      "captureCount": 7
     },
     {
       "postId": "17915094036670331",
@@ -642,7 +762,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 6
+      "captureCount": 7
     },
     {
       "postId": "18117115217352766",
@@ -662,7 +782,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 6
+      "captureCount": 7
     },
     {
       "postId": "17948876469091161",
@@ -682,7 +802,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 6
+      "captureCount": 7
     },
     {
       "postId": "18152492500759851",
@@ -702,16 +822,16 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 6
+      "captureCount": 7
     },
     {
       "postId": "18103539749441344",
       "timestamp": "2026-12-26T21:02:50+09:00",
       "postingTime": "21:02",
       "text": "年末の片づけ、終わった場所を数えるほうが気持ちがラクかも。まだ残っている場所は明日考えよう。今日もお疲れさま🌙",
-      "views": 3,
+      "views": 4,
       "previousViews": 3,
-      "viewsIncrease": 0,
+      "viewsIncrease": 1,
       "likes": 0,
       "likesIncrease": 0,
       "likeRate": 0,
@@ -722,7 +842,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 6
+      "captureCount": 7
     },
     {
       "postId": "18016826051989897",
@@ -742,7 +862,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 7
+      "captureCount": 8
     },
     {
       "postId": "18381519070214842",
@@ -762,7 +882,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0.2,
-      "captureCount": 7
+      "captureCount": 8
     },
     {
       "postId": "18156963862543486",
@@ -782,7 +902,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 7
+      "captureCount": 8
     },
     {
       "postId": "18363894673219716",
@@ -802,7 +922,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 7
+      "captureCount": 8
     },
     {
       "postId": "18158065102538846",
@@ -822,7 +942,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 7
+      "captureCount": 8
     },
     {
       "postId": "18120164072332465",
@@ -842,7 +962,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 7
+      "captureCount": 8
     },
     {
       "postId": "18049840871838588",
@@ -862,7 +982,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 8
+      "captureCount": 9
     },
     {
       "postId": "18118082005886568",
@@ -882,7 +1002,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 8
+      "captureCount": 9
     },
     {
       "postId": "18167287645506913",
@@ -890,8 +1010,8 @@
       "postingTime": "20:03",
       "text": "PR｜水筒を洗ったあと、ふたとパッキンだけ翌朝どこに置いたか分からなくなる。towerのワイドジャグボトルスタンドを選ぶなら、本体だけでなく、外したパーツも一緒に置ける余白があるかを確認したい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00poxi8.8dcsqc7d.g00poxi8.8dcsr6cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-style%2Fkom01_121_bottle%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-style%2Fi%2F10002004%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
       "views": 5,
-      "previousViews": 3,
-      "viewsIncrease": 2,
+      "previousViews": 5,
+      "viewsIncrease": 0,
       "likes": 0,
       "likesIncrease": 0,
       "likeRate": 0,
@@ -902,7 +1022,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 9
+      "captureCount": 10
     },
     {
       "postId": "18093781916281156",
@@ -922,7 +1042,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 9
+      "captureCount": 10
     },
     {
       "postId": "17899214412432892",
@@ -942,16 +1062,16 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 9
+      "captureCount": 10
     },
     {
       "postId": "18107035472433078",
       "timestamp": "2026-12-24T11:32:51+09:00",
       "postingTime": "11:32",
       "text": "PR｜魚を焼くのはいいけど、食べ終わってから網を洗うのが面倒な日も。グリル専用の焼き魚トレーを検討するなら、グリルの説明書でトレーを使える機種か、庫内に収まるかを先に確認したい。\n\nhttps://hb.afl.rakuten.co.jp/hgc/g00rlif8.8dcsq864.g00rlif8.8dcsr079/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fle-cure%2Fim-1007123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fle-cure%2Fi%2F10002233%2F&rafcid=wsc_i_is_21321166-5089-4096-b41e-df32a3c2a825",
-      "views": 3,
+      "views": 4,
       "previousViews": 3,
-      "viewsIncrease": 0,
+      "viewsIncrease": 1,
       "likes": 0,
       "likesIncrease": 0,
       "likeRate": 0,
@@ -962,7 +1082,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 9
+      "captureCount": 10
     },
     {
       "postId": "18094622165312788",
@@ -982,7 +1102,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 9
+      "captureCount": 10
     },
     {
       "postId": "17992591787880055",
@@ -1002,7 +1122,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 9
+      "captureCount": 10
     },
     {
       "postId": "18037423409882532",
@@ -1022,7 +1142,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 10
+      "captureCount": 11
     },
     {
       "postId": "17963541033274242",
@@ -1042,7 +1162,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0.6666666666666666,
-      "captureCount": 10
+      "captureCount": 11
     },
     {
       "postId": "18128125345994301",
@@ -1062,7 +1182,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 10
+      "captureCount": 11
     },
     {
       "postId": "18118018103129227",
@@ -1082,7 +1202,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 10
+      "captureCount": 11
     },
     {
       "postId": "18149933140593885",
@@ -1102,7 +1222,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 10
+      "captureCount": 11
     },
     {
       "postId": "18609913639070495",
@@ -1122,7 +1242,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 10
+      "captureCount": 11
     },
     {
       "postId": "17991380658130551",
@@ -1142,7 +1262,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 11
+      "captureCount": 12
     },
     {
       "postId": "18082665335485597",
@@ -1162,7 +1282,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 11
+      "captureCount": 12
     },
     {
       "postId": "17971812183212623",
@@ -1182,7 +1302,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 11
+      "captureCount": 12
     },
     {
       "postId": "18113448734192067",
@@ -1202,7 +1322,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0.2,
-      "captureCount": 11
+      "captureCount": 12
     },
     {
       "postId": "18107121020054971",
@@ -1222,7 +1342,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 11
+      "captureCount": 12
     },
     {
       "postId": "18132715114847435",
@@ -1242,7 +1362,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 11
+      "captureCount": 12
     },
     {
       "postId": "18133490824872909",
@@ -1262,7 +1382,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 12
+      "captureCount": 13
     },
     {
       "postId": "17896612647624124",
@@ -1282,7 +1402,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 12
+      "captureCount": 13
     },
     {
       "postId": "18007825193808372",
@@ -1302,7 +1422,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 12
+      "captureCount": 13
     },
     {
       "postId": "18157565710549927",
@@ -1322,7 +1442,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 12
+      "captureCount": 13
     },
     {
       "postId": "18142472926708653",
@@ -1342,7 +1462,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 1,
-      "captureCount": 12
+      "captureCount": 13
     },
     {
       "postId": "18018166121768004",
@@ -1362,7 +1482,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 12
+      "captureCount": 13
     },
     {
       "postId": "18107029340646201",
@@ -1382,7 +1502,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 13
+      "captureCount": 14
     },
     {
       "postId": "18123625559465923",
@@ -1402,7 +1522,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 13
+      "captureCount": 14
     },
     {
       "postId": "18151114186587865",
@@ -1422,7 +1542,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 13
+      "captureCount": 14
     },
     {
       "postId": "18124401031983795",
@@ -1442,7 +1562,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 13
+      "captureCount": 14
     },
     {
       "postId": "18152464459564002",
@@ -1462,7 +1582,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 13
+      "captureCount": 14
     },
     {
       "postId": "18114427250578240",
@@ -1482,7 +1602,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 13
+      "captureCount": 14
     },
     {
       "postId": "18061360547606121",
@@ -1502,7 +1622,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 14
+      "captureCount": 15
     },
     {
       "postId": "17921369274518029",
@@ -1522,7 +1642,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0.2,
-      "captureCount": 14
+      "captureCount": 15
     },
     {
       "postId": "18112921655636974",
@@ -1542,7 +1662,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 14
+      "captureCount": 15
     },
     {
       "postId": "18112975127330645",
@@ -1562,7 +1682,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 14
+      "captureCount": 15
     },
     {
       "postId": "17939155905143871",
@@ -1582,7 +1702,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 14
+      "captureCount": 15
     },
     {
       "postId": "18136237405694850",
@@ -1602,7 +1722,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 14
+      "captureCount": 15
     },
     {
       "postId": "18120626546025398",
@@ -1622,27 +1742,27 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 15
+      "captureCount": 16
     },
     {
       "postId": "18080477819762231",
       "timestamp": "2026-12-18T17:32:51+09:00",
       "postingTime": "17:32",
       "text": "献立を決めてから冷蔵庫を開けると、だいたい何かが足りない。金曜は順番を逆にして、残ってるものが今日の献立ってことにしよう🥬",
-      "views": 7,
-      "previousViews": 6,
+      "views": 8,
+      "previousViews": 7,
       "viewsIncrease": 1,
       "likes": 1,
       "likesIncrease": 0,
-      "likeRate": 0.14285714285714285,
+      "likeRate": 0.125,
       "replies": 0,
       "repliesIncrease": 0,
       "replyRate": 0,
       "reposts": 0,
       "repostsIncrease": 0,
       "repostRate": 0,
-      "totalReactionRate": 0.14285714285714285,
-      "captureCount": 15
+      "totalReactionRate": 0.125,
+      "captureCount": 16
     },
     {
       "postId": "18104795837671897",
@@ -1662,7 +1782,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 15
+      "captureCount": 16
     },
     {
       "postId": "18189918250429620",
@@ -1682,7 +1802,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 15
+      "captureCount": 16
     },
     {
       "postId": "18134630833831928",
@@ -1702,7 +1822,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 15
+      "captureCount": 16
     },
     {
       "postId": "18020194388996192",
@@ -1722,7 +1842,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 15
+      "captureCount": 16
     },
     {
       "postId": "18119333081274797",
@@ -1742,7 +1862,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 16
+      "captureCount": 17
     },
     {
       "postId": "17921412444265846",
@@ -1762,7 +1882,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 16
+      "captureCount": 17
     },
     {
       "postId": "18002088018113041",
@@ -1782,7 +1902,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0.1,
-      "captureCount": 16
+      "captureCount": 17
     },
     {
       "postId": "18103722707218009",
@@ -1802,7 +1922,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 16
+      "captureCount": 17
     },
     {
       "postId": "18128849165296498",
@@ -1822,7 +1942,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0.25,
-      "captureCount": 16
+      "captureCount": 17
     },
     {
       "postId": "18458274268127757",
@@ -1842,7 +1962,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 16
+      "captureCount": 17
     },
     {
       "postId": "18114437422927518",
@@ -1862,7 +1982,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 17
+      "captureCount": 18
     },
     {
       "postId": "17921141748550777",
@@ -1882,7 +2002,7 @@
       "repostsIncrease": 0,
       "repostRate": 0,
       "totalReactionRate": 0,
-      "captureCount": 17
+      "captureCount": 18
     },
     {
       "postId": "18135652627849136",
